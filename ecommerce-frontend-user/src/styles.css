@@ -1,0 +1,250 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "@fontsource-variable/vazirmatn";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@theme inline {
+  --font-sans: "Vazirmatn Variable", "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-gold-soft: var(--gold-soft);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-danger: var(--danger);
+  --shadow-gold: 0 10px 30px -12px color-mix(in oklab, var(--gold) 60%, transparent);
+  --shadow-card: 0 8px 30px -16px color-mix(in oklab, var(--navy) 35%, transparent);
+  --shadow-dock: 0 -8px 30px color-mix(in oklab, var(--navy) 12%, transparent);
+}
+
+:root {
+  --radius: 0.85rem;
+  --background: oklch(0.984 0.003 247.858);
+  --foreground: oklch(0.208 0.042 265.755);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.208 0.042 265.755);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.208 0.042 265.755);
+  --primary: oklch(0.208 0.042 265.755);
+  --primary-foreground: oklch(0.984 0.003 247.858);
+  --secondary: oklch(0.955 0.01 250);
+  --secondary-foreground: oklch(0.279 0.041 260.031);
+  --muted: oklch(0.955 0.01 250);
+  --muted-foreground: oklch(0.52 0.04 257);
+  --accent: oklch(0.962 0.059 95.617);
+  --accent-foreground: oklch(0.47 0.137 46.201);
+  --destructive: oklch(0.586 0.253 17.585);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(0.915 0.013 255.508);
+  --input: oklch(0.915 0.013 255.508);
+  --ring: oklch(0.666 0.179 58.318);
+  --gold: oklch(0.666 0.179 58.318);
+  --gold-foreground: oklch(0.99 0.01 90);
+  --gold-soft: oklch(0.769 0.188 70.08);
+  --navy: oklch(0.208 0.042 265.755);
+  --navy-foreground: oklch(0.984 0.003 247.858);
+  --success: oklch(0.596 0.145 163.225);
+  --warning: oklch(0.666 0.179 58.318);
+  --info: oklch(0.588 0.158 241.966);
+  --danger: oklch(0.586 0.253 17.585);
+  --chart-1: oklch(0.666 0.179 58.318);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.208 0.042 265.755);
+  --sidebar-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-primary: oklch(0.769 0.188 70.08);
+  --sidebar-primary-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-accent: oklch(0.279 0.041 260.031);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.769 0.188 70.08);
+}
+
+.dark {
+  --background: oklch(0.17 0.03 266);
+  --foreground: oklch(0.96 0.005 248);
+  --card: oklch(0.22 0.04 265);
+  --card-foreground: oklch(0.96 0.005 248);
+  --popover: oklch(0.22 0.04 265);
+  --popover-foreground: oklch(0.96 0.005 248);
+  --primary: oklch(0.769 0.188 70.08);
+  --primary-foreground: oklch(0.208 0.042 265.755);
+  --secondary: oklch(0.279 0.041 260.031);
+  --secondary-foreground: oklch(0.96 0.005 248);
+  --muted: oklch(0.26 0.04 262);
+  --muted-foreground: oklch(0.72 0.03 256);
+  --accent: oklch(0.3 0.06 60);
+  --accent-foreground: oklch(0.85 0.15 80);
+  --destructive: oklch(0.645 0.246 16.439);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.769 0.188 70.08);
+  --gold: oklch(0.769 0.188 70.08);
+  --gold-foreground: oklch(0.208 0.042 265.755);
+  --gold-soft: oklch(0.828 0.189 84.429);
+  --navy: oklch(0.13 0.03 266);
+  --navy-foreground: oklch(0.984 0.003 247.858);
+  --success: oklch(0.696 0.17 162.48);
+  --warning: oklch(0.769 0.188 70.08);
+  --info: oklch(0.685 0.169 237.323);
+  --danger: oklch(0.645 0.246 16.439);
+  --chart-1: oklch(0.769 0.188 70.08);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.685 0.169 237.323);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.13 0.03 266);
+  --sidebar-foreground: oklch(0.96 0.005 248);
+  --sidebar-primary: oklch(0.769 0.188 70.08);
+  --sidebar-primary-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-accent: oklch(0.26 0.04 262);
+  --sidebar-accent-foreground: oklch(0.96 0.005 248);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.769 0.188 70.08);
+}
+
+@utility hero-surface {
+  background:
+    radial-gradient(60% 80% at 15% 20%, color-mix(in oklab, var(--gold) 35%, transparent), transparent 70%),
+    linear-gradient(135deg, var(--navy), color-mix(in oklab, var(--navy) 80%, var(--info)));
+  color: var(--navy-foreground);
+}
+
+@utility text-gold-gradient {
+  background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
+
+/* Sticky side panel that stays below the sticky site header (height published by SiteHeader as
+   --site-header-h) and scrolls on its own when it is taller than the visible area. */
+@utility sticky-below-header {
+  position: sticky;
+  top: calc(var(--site-header-h, 10rem) + 1rem);
+  max-height: calc(100dvh - var(--site-header-h, 10rem) - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/*
+ * Independent scroll panes (laptop and up).
+ * Each pane is its own scroll container, so it owns its own scrollbar. In an RTL page the browser
+ * draws a container's scrollbar on its LEFT edge; setting direction:ltr on the scroll container
+ * moves it to the RIGHT edge. The content wrapper inside restores direction:rtl (see .pane-body).
+ */
+@utility pane-scroll {
+  direction: ltr;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-gutter: stable;
+}
+@utility pane-body {
+  direction: rtl;
+  text-align: right;
+}
+/* Wheel scrolling stays inside the pane (does not drag the page or the other pane along). */
+@utility pane-contain {
+  overscroll-behavior: contain;
+}
+
+/* Height of the area under the sticky site header: the two panes fill exactly this. */
+@utility pane-shell {
+  height: calc(100dvh - var(--site-header-h, 10rem));
+}

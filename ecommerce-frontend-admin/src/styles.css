@@ -1,0 +1,268 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system: "Luxury Navy & Warm Gold" admin console.
+ * Navy surfaces (sidebar + header), warm ivory canvas, amber/gold accent,
+ * and four semantic status families (success / warning / info / danger).
+ */
+
+@theme inline {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-glow: var(--primary-glow);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-navy: var(--navy);
+  --color-navy-2: var(--navy-2);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-navy-muted: var(--navy-muted);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-strong: var(--success-strong);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-strong: var(--warning-strong);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-strong: var(--info-strong);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-strong: var(--danger-strong);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Navy (#0F172A / #1E293B) */
+  --navy: oklch(0.208 0.042 265.755);
+  --navy-2: oklch(0.279 0.041 260.031);
+  --navy-foreground: oklch(0.968 0.007 247.896);
+  --navy-muted: oklch(0.704 0.04 256.788);
+
+  /* Gold (#D97706 / #F59E0B) */
+  --gold: oklch(0.666 0.179 58.318);
+  --gold-soft: oklch(0.962 0.059 95.617);
+
+  --background: oklch(0.982 0.005 85);
+  --foreground: oklch(0.208 0.042 265.755);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.208 0.042 265.755);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.208 0.042 265.755);
+  --primary: oklch(0.666 0.179 58.318);
+  --primary-foreground: oklch(0.99 0.01 85);
+  --primary-glow: oklch(0.769 0.188 70.08);
+  --secondary: oklch(0.955 0.009 85);
+  --secondary-foreground: oklch(0.279 0.041 260.031);
+  --muted: oklch(0.96 0.007 85);
+  --muted-foreground: oklch(0.5 0.03 260);
+  --accent: oklch(0.962 0.04 85);
+  --accent-foreground: oklch(0.473 0.137 46.201);
+  --destructive: oklch(0.586 0.253 17.585);
+  --destructive-foreground: oklch(0.985 0.01 17);
+  --border: oklch(0.915 0.012 85);
+  --input: oklch(0.89 0.014 85);
+  --ring: oklch(0.769 0.188 70.08);
+
+  --success: oklch(0.596 0.145 163.225);
+  --success-soft: oklch(0.95 0.052 163.051);
+  --success-strong: oklch(0.432 0.095 166.913);
+  --warning: oklch(0.666 0.179 58.318);
+  --warning-soft: oklch(0.962 0.059 95.617);
+  --warning-strong: oklch(0.473 0.137 46.201);
+  --info: oklch(0.588 0.158 241.966);
+  --info-soft: oklch(0.951 0.026 236.824);
+  --info-strong: oklch(0.443 0.11 240.79);
+  --danger: oklch(0.586 0.253 17.585);
+  --danger-soft: oklch(0.941 0.03 12.58);
+  --danger-strong: oklch(0.455 0.188 13.697);
+
+  --chart-1: oklch(0.666 0.179 58.318);
+  --chart-2: oklch(0.279 0.041 260.031);
+  --chart-3: oklch(0.596 0.145 163.225);
+  --chart-4: oklch(0.588 0.158 241.966);
+  --chart-5: oklch(0.586 0.253 17.585);
+
+  --sidebar: oklch(0.208 0.042 265.755);
+  --sidebar-foreground: oklch(0.869 0.022 252.894);
+  --sidebar-primary: oklch(0.769 0.188 70.08);
+  --sidebar-primary-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-accent: oklch(0.279 0.041 260.031);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(0.3 0.04 260);
+  --sidebar-ring: oklch(0.769 0.188 70.08);
+
+  --gradient-gold: linear-gradient(135deg, var(--gold), var(--primary-glow));
+  --gradient-navy: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+  --shadow-elegant: 0 12px 32px -14px color-mix(in oklab, var(--navy) 35%, transparent);
+  --shadow-gold: 0 10px 28px -12px color-mix(in oklab, var(--gold) 55%, transparent);
+}
+
+.dark {
+  --background: oklch(0.17 0.035 265);
+  --foreground: oklch(0.968 0.007 247.896);
+  --card: oklch(0.208 0.042 265.755);
+  --card-foreground: oklch(0.968 0.007 247.896);
+  --popover: oklch(0.208 0.042 265.755);
+  --popover-foreground: oklch(0.968 0.007 247.896);
+  --secondary: oklch(0.279 0.041 260.031);
+  --secondary-foreground: oklch(0.968 0.007 247.896);
+  --muted: oklch(0.279 0.041 260.031);
+  --muted-foreground: oklch(0.704 0.04 256.788);
+  --accent: oklch(0.3 0.05 60);
+  --accent-foreground: oklch(0.9 0.1 85);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    /*
+     * The page itself is RTL (see <body>), but the browser puts a scroll container's vertical scrollbar on the
+     * side the container's own "direction" starts from. An RTL root would put the page scrollbar on the LEFT,
+     * so the root is LTR (scrollbar on the right) and <body> flips everything back to RTL.
+     */
+    direction: ltr;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "ss01";
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* Form controls never inherit text-align from the browser default; keep them RTL-right. */
+  input,
+  textarea,
+  select,
+  button {
+    font-family: inherit;
+  }
+  input:not([dir="ltr"]),
+  textarea:not([dir="ltr"]) {
+    text-align: right;
+  }
+  /* Technical fields (URLs, e-mail, English keys) stay left-to-right but sit on the right edge. */
+  input[dir="ltr"],
+  textarea[dir="ltr"] {
+    text-align: right;
+  }
+}
+
+@utility bg-gold-gradient {
+  background-image: var(--gradient-gold);
+}
+
+@utility bg-navy-gradient {
+  background-image: var(--gradient-navy);
+}
+
+@utility shadow-elegant {
+  box-shadow: var(--shadow-elegant);
+}
+
+@utility shadow-gold {
+  box-shadow: var(--shadow-gold);
+}
+
+@utility ltr-nums {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+/*
+ * Puts a scroll container's vertical scrollbar on the RIGHT edge inside an RTL app.
+ * The scrollbar side follows the container's `direction`, so the container itself is LTR while its direct
+ * children (the real content) are RTL again (rule in @layer base below). Use it together with `overflow-y-auto`.
+ * The child rule lives in the base layer on purpose: a utility on a nested container always wins over it, so a
+ * scrollbar-right container placed directly inside another one stays LTR.
+ */
+@utility scrollbar-right {
+  direction: ltr;
+}
+
+@layer base {
+  .scrollbar-right > * {
+    direction: rtl;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility animate-fade-up {
+  animation: fade-up 0.35s ease-out both;
+}

@@ -1,0 +1,3926 @@
+{
+ "categories": [
+  {
+   "key": "digital",
+   "title": "کالای دیجیتال",
+   "parent": null,
+   "order": 1,
+   "description": "موبایل، لپ‌تاپ، هدفون و ساعت هوشمند با گارانتی معتبر و ضمانت اصالت کالا."
+  },
+  {
+   "key": "phone",
+   "title": "موبایل",
+   "parent": "digital",
+   "order": 1,
+   "description": "گوشی‌های هوشمند با ظرفیت‌ها و رنگ‌های مختلف."
+  },
+  {
+   "key": "laptop",
+   "title": "لپ‌تاپ",
+   "parent": "digital",
+   "order": 2,
+   "description": "لپ‌تاپ‌های اداری، دانشجویی و گیمینگ."
+  },
+  {
+   "key": "audio",
+   "title": "هدفون و هندزفری",
+   "parent": "digital",
+   "order": 3,
+   "description": "هدفون، هندزفری و ایربادز بی‌سیم و سیمی."
+  },
+  {
+   "key": "watch",
+   "title": "ساعت هوشمند",
+   "parent": "digital",
+   "order": 4,
+   "description": "ساعت و مچ‌بند هوشمند برای ورزش و روزمره."
+  },
+  {
+   "key": "fashion",
+   "title": "مد و پوشاک",
+   "parent": null,
+   "order": 2,
+   "description": "پوشاک، کفش و کیف مردانه و زنانه."
+  },
+  {
+   "key": "mens",
+   "title": "پوشاک مردانه",
+   "parent": "fashion",
+   "order": 1,
+   "description": "تی‌شرت، هودی و شلوار مردانه."
+  },
+  {
+   "key": "womens",
+   "title": "پوشاک زنانه",
+   "parent": "fashion",
+   "order": 2,
+   "description": "پیراهن، بلوز، هودی و شلوار زنانه."
+  },
+  {
+   "key": "shoes",
+   "title": "کفش",
+   "parent": "fashion",
+   "order": 3,
+   "description": "کفش ورزشی و روزمره مردانه، زنانه و بچگانه."
+  },
+  {
+   "key": "bags",
+   "title": "کیف و کوله‌پشتی",
+   "parent": "fashion",
+   "order": 4,
+   "description": "کوله‌پشتی، کیف دوشی و کیف دستی."
+  },
+  {
+   "key": "home",
+   "title": "خانه و آشپزخانه",
+   "parent": null,
+   "order": 3,
+   "description": "لوازم کاربردی و دکوری برای خانه و آشپزخانه."
+  },
+  {
+   "key": "mugs",
+   "title": "لیوان و فلاسک",
+   "parent": "home",
+   "order": 1,
+   "description": "لیوان، ماگ، فلاسک و قمقمه."
+  },
+  {
+   "key": "lighting",
+   "title": "آباژور و روشنایی",
+   "parent": "home",
+   "order": 2,
+   "description": "آباژور، چراغ مطالعه و چراغ خواب."
+  },
+  {
+   "key": "beauty",
+   "title": "زیبایی و سلامت",
+   "parent": null,
+   "order": 4,
+   "description": "عطر، آرایشی و مراقبت پوست."
+  },
+  {
+   "key": "perfume",
+   "title": "عطر و ادکلن",
+   "parent": "beauty",
+   "order": 1,
+   "description": "عطر و ادکلن مردانه، زنانه و یونیسکس."
+  },
+  {
+   "key": "makeup",
+   "title": "آرایشی و مراقبتی",
+   "parent": "beauty",
+   "order": 2,
+   "description": "رژ لب، کرم مرطوب‌کننده و ضدآفتاب."
+  }
+ ],
+ "options": [
+  {
+   "category": "digital",
+   "key": "brand",
+   "title": "برند",
+   "type": "select",
+   "values": [
+    "Nova",
+    "Aura",
+    "Zigma",
+    "Tera",
+    "Pardis"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 1,
+   "guide": null
+  },
+  {
+   "category": "digital",
+   "key": "color",
+   "title": "رنگ",
+   "type": "select",
+   "values": [
+    "مشکی",
+    "سفید",
+    "نقره‌ای",
+    "خاکستری",
+    "آبی",
+    "طلایی",
+    "بنفش",
+    "سبز",
+    "قرمز",
+    "صورتی",
+    "قهوه‌ای",
+    "سرمه‌ای"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 2,
+   "guide": null
+  },
+  {
+   "category": "phone",
+   "key": "ram",
+   "title": "رم",
+   "type": "select",
+   "values": [
+    "۴ گیگابایت",
+    "۶ گیگابایت",
+    "۸ گیگابایت",
+    "۱۲ گیگابایت"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "phone",
+   "key": "storage",
+   "title": "حافظه داخلی",
+   "type": "select",
+   "values": [
+    "۶۴ گیگابایت",
+    "۱۲۸ گیگابایت",
+    "۲۵۶ گیگابایت",
+    "۵۱۲ گیگابایت"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 4,
+   "guide": null
+  },
+  {
+   "category": "phone",
+   "key": "screen_size",
+   "title": "اندازه صفحه‌نمایش",
+   "type": "number",
+   "unit": "اینچ",
+   "min": 4,
+   "max": 8,
+   "required": false,
+   "isFilterable": true,
+   "order": 5
+  },
+  {
+   "category": "laptop",
+   "key": "cpu",
+   "title": "پردازنده",
+   "type": "select",
+   "values": [
+    "Core i5",
+    "Core i7",
+    "Ryzen 5",
+    "Ryzen 7"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "laptop",
+   "key": "ram",
+   "title": "رم",
+   "type": "select",
+   "values": [
+    "۸ گیگابایت",
+    "۱۶ گیگابایت",
+    "۳۲ گیگابایت"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 4,
+   "guide": null
+  },
+  {
+   "category": "laptop",
+   "key": "storage",
+   "title": "حافظه داخلی",
+   "type": "select",
+   "values": [
+    "۲۵۶ گیگابایت",
+    "۵۱۲ گیگابایت",
+    "۱۰۲۴ گیگابایت"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 5,
+   "guide": null
+  },
+  {
+   "category": "laptop",
+   "key": "screen_size",
+   "title": "اندازه صفحه‌نمایش",
+   "type": "number",
+   "unit": "اینچ",
+   "min": 11,
+   "max": 18,
+   "required": false,
+   "isFilterable": true,
+   "order": 6
+  },
+  {
+   "category": "audio",
+   "key": "connection",
+   "title": "نوع اتصال",
+   "type": "select",
+   "values": [
+    "بی‌سیم",
+    "سیمی"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "audio",
+   "key": "noise_cancelling",
+   "title": "حذف نویز فعال",
+   "type": "boolean",
+   "required": false,
+   "isFilterable": true,
+   "order": 4
+  },
+  {
+   "category": "watch",
+   "key": "strap_material",
+   "title": "جنس بند",
+   "type": "select",
+   "values": [
+    "سیلیکون",
+    "چرم",
+    "استیل"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "watch",
+   "key": "waterproof",
+   "title": "ضدآب",
+   "type": "boolean",
+   "required": false,
+   "isFilterable": true,
+   "order": 4
+  },
+  {
+   "category": "fashion",
+   "key": "brand",
+   "title": "برند",
+   "type": "select",
+   "values": [
+    "آریاپوش",
+    "نخ‌ریس",
+    "مدآرا",
+    "پارس‌مد",
+    "رادین"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 1,
+   "guide": null
+  },
+  {
+   "category": "fashion",
+   "key": "color",
+   "title": "رنگ",
+   "type": "select",
+   "values": [
+    "مشکی",
+    "سفید",
+    "خاکستری",
+    "آبی",
+    "سرمه‌ای",
+    "قرمز",
+    "سبز",
+    "صورتی",
+    "بنفش",
+    "کرم",
+    "قهوه‌ای"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 2,
+   "guide": null
+  },
+  {
+   "category": "mens",
+   "key": "size",
+   "title": "سایز",
+   "type": "multiselect",
+   "values": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 3
+  },
+  {
+   "category": "mens",
+   "key": "fabric",
+   "title": "جنس پارچه",
+   "type": "select",
+   "values": [
+    "نخی",
+    "پلی‌استر",
+    "کتان",
+    "پشمی"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 4,
+   "guide": null
+  },
+  {
+   "category": "womens",
+   "key": "size",
+   "title": "سایز",
+   "type": "multiselect",
+   "values": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 3
+  },
+  {
+   "category": "womens",
+   "key": "fabric",
+   "title": "جنس پارچه",
+   "type": "select",
+   "values": [
+    "نخی",
+    "پلی‌استر",
+    "کتان",
+    "پشمی"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 4,
+   "guide": null
+  },
+  {
+   "category": "shoes",
+   "key": "size",
+   "title": "سایز",
+   "type": "multiselect",
+   "values": [
+    "۳۸",
+    "۳۹",
+    "۴۰",
+    "۴۱",
+    "۴۲",
+    "۴۳",
+    "۴۴",
+    "۴۵"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 3
+  },
+  {
+   "category": "shoes",
+   "key": "material",
+   "title": "جنس",
+   "type": "select",
+   "values": [
+    "چرم طبیعی",
+    "چرم مصنوعی",
+    "پارچه‌ای"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 4,
+   "guide": null
+  },
+  {
+   "category": "bags",
+   "key": "material",
+   "title": "جنس",
+   "type": "select",
+   "values": [
+    "چرم طبیعی",
+    "چرم مصنوعی",
+    "پارچه‌ای",
+    "پلی‌استر ضدآب"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "bags",
+   "key": "capacity",
+   "title": "ظرفیت",
+   "type": "number",
+   "unit": "لیتر",
+   "min": 1,
+   "max": 60,
+   "required": false,
+   "isFilterable": true,
+   "order": 4
+  },
+  {
+   "category": "home",
+   "key": "brand",
+   "title": "برند",
+   "type": "select",
+   "values": [
+    "خانه‌آرا",
+    "پارس‌دکور",
+    "نوین‌خانه"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 1,
+   "guide": null
+  },
+  {
+   "category": "home",
+   "key": "color",
+   "title": "رنگ",
+   "type": "select",
+   "values": [
+    "مشکی",
+    "سفید",
+    "نقره‌ای",
+    "آبی",
+    "سبز",
+    "کرم",
+    "زرد",
+    "قهوه‌ای"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 2,
+   "guide": null
+  },
+  {
+   "category": "mugs",
+   "key": "material",
+   "title": "جنس",
+   "type": "select",
+   "values": [
+    "سرامیک",
+    "استیل",
+    "شیشه",
+    "پلاستیک"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "mugs",
+   "key": "capacity_ml",
+   "title": "حجم",
+   "type": "number",
+   "unit": "میلی‌لیتر",
+   "min": 100,
+   "max": 2000,
+   "required": false,
+   "isFilterable": true,
+   "order": 4
+  },
+  {
+   "category": "lighting",
+   "key": "bulb_type",
+   "title": "نوع لامپ",
+   "type": "select",
+   "values": [
+    "LED",
+    "رشته‌ای",
+    "کم‌مصرف"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 3,
+   "guide": null
+  },
+  {
+   "category": "lighting",
+   "key": "power",
+   "title": "توان مصرفی",
+   "type": "number",
+   "unit": "وات",
+   "min": 1,
+   "max": 100,
+   "required": false,
+   "isFilterable": true,
+   "order": 4
+  },
+  {
+   "category": "beauty",
+   "key": "brand",
+   "title": "برند",
+   "type": "select",
+   "values": [
+    "رز",
+    "عطرسا",
+    "نیلوفر",
+    "آرنوا",
+    "ماهور"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 1,
+   "guide": null
+  },
+  {
+   "category": "perfume",
+   "key": "gender",
+   "title": "مناسب برای",
+   "type": "select",
+   "values": [
+    "مردانه",
+    "زنانه",
+    "یونیسکس"
+   ],
+   "required": true,
+   "isFilterable": true,
+   "order": 2,
+   "guide": null
+  },
+  {
+   "category": "perfume",
+   "key": "volume",
+   "title": "حجم",
+   "type": "number",
+   "unit": "میلی‌لیتر",
+   "min": 10,
+   "max": 500,
+   "required": false,
+   "isFilterable": true,
+   "order": 3
+  },
+  {
+   "category": "perfume",
+   "key": "fragrance_family",
+   "title": "خانواده بویایی",
+   "type": "select",
+   "values": [
+    "چوبی",
+    "گلی",
+    "شرقی",
+    "مرکباتی",
+    "شیرین"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 4,
+   "guide": null
+  },
+  {
+   "category": "makeup",
+   "key": "product_type",
+   "title": "نوع محصول",
+   "type": "select",
+   "values": [
+    "رژ لب",
+    "کرم مرطوب‌کننده",
+    "ضدآفتاب"
+   ],
+   "required": false,
+   "isFilterable": true,
+   "order": 2,
+   "guide": null
+  }
+ ],
+ "products": [
+  {
+   "id": "p001",
+   "category": "phone",
+   "title": "گوشی موبایل Nova مدل X1 Pro دو سیم‌کارت ظرفیت ۲۵۶ گیگابایت و رم ۸ گیگابایت",
+   "description": "گوشی Nova X1 Pro با صفحه‌نمایش ۶.۷ اینچی، رم ۸ گیگابایت و حافظه داخلی ۲۵۶ گیگابایت برای کار، بازی و عکاسی طراحی شده است. دوربین سه‌گانه با پایدارساز تصویر، باتری پرظرفیت با شارژ سریع و پردازنده قدرتمند، تجربه‌ای روان و بدون تأخیر می‌دهد. رنگ مشکی؛ ضمانت اصالت و ۱۸ ماه گارانتی.",
+   "price": 32500000,
+   "stock": 90,
+   "tags": [
+    "گوشی",
+    "موبایل",
+    "گوشی هوشمند",
+    "Nova",
+    "مشکی"
+   ],
+   "options": {
+    "brand": "Nova",
+    "color": "مشکی",
+    "ram": "۸ گیگابایت",
+    "storage": "۲۵۶ گیگابایت",
+    "screen_size": 6.7
+   },
+   "metaTitle": "خرید گوشی موبایل Nova مدل X1 Pro دو سیم‌کارت… | زرین‌شاپ",
+   "metaDescription": "گوشی موبایل Nova مدل X1 Pro دو سیم‌کارت ظرفیت ۲۵۶ گیگابایت و رم ۸ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p001-1.jpg",
+    "p001-2.jpg"
+   ],
+   "viewCount": 3905,
+   "purchaseCount": 235
+  },
+  {
+   "id": "p002",
+   "category": "phone",
+   "title": "گوشی موبایل Nova مدل X1 دو سیم‌کارت ظرفیت ۱۲۸ گیگابایت و رم ۸ گیگابایت",
+   "description": "گوشی Nova X1 با صفحه‌نمایش ۶.۵ اینچی، رم ۸ گیگابایت و حافظه داخلی ۱۲۸ گیگابایت برای کار، بازی و عکاسی طراحی شده است. دوربین سه‌گانه با پایدارساز تصویر، باتری پرظرفیت با شارژ سریع و پردازنده قدرتمند، تجربه‌ای روان و بدون تأخیر می‌دهد. رنگ آبی؛ ضمانت اصالت و ۱۸ ماه گارانتی.",
+   "price": 24900000,
+   "stock": 120,
+   "tags": [
+    "گوشی",
+    "موبایل",
+    "گوشی هوشمند",
+    "Nova",
+    "آبی"
+   ],
+   "options": {
+    "brand": "Nova",
+    "color": "آبی",
+    "ram": "۸ گیگابایت",
+    "storage": "۱۲۸ گیگابایت",
+    "screen_size": 6.5
+   },
+   "metaTitle": "خرید گوشی موبایل Nova مدل X1 دو سیم‌کارت ظرفیت… | زرین‌شاپ",
+   "metaDescription": "گوشی موبایل Nova مدل X1 دو سیم‌کارت ظرفیت ۱۲۸ گیگابایت و رم ۸ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p002-1.jpg",
+    "p002-2.jpg"
+   ],
+   "viewCount": 2066,
+   "purchaseCount": 80
+  },
+  {
+   "id": "p003",
+   "category": "phone",
+   "title": "گوشی موبایل Aura مدل A55 دو سیم‌کارت ظرفیت ۱۲۸ گیگابایت و رم ۶ گیگابایت",
+   "description": "گوشی Aura A55 با صفحه‌نمایش ۶.۴ اینچی، رم ۶ گیگابایت و حافظه داخلی ۱۲۸ گیگابایت برای کار، بازی و عکاسی طراحی شده است. دوربین سه‌گانه با پایدارساز تصویر، باتری پرظرفیت با شارژ سریع و پردازنده قدرتمند، تجربه‌ای روان و بدون تأخیر می‌دهد. رنگ سبز؛ ضمانت اصالت و ۱۸ ماه گارانتی.",
+   "price": 15800000,
+   "stock": 35,
+   "tags": [
+    "گوشی",
+    "موبایل",
+    "گوشی هوشمند",
+    "Aura",
+    "سبز"
+   ],
+   "options": {
+    "brand": "Aura",
+    "color": "سبز",
+    "ram": "۶ گیگابایت",
+    "storage": "۱۲۸ گیگابایت",
+    "screen_size": 6.4
+   },
+   "metaTitle": "خرید گوشی موبایل Aura مدل A55 دو سیم‌کارت ظرفیت… | زرین‌شاپ",
+   "metaDescription": "گوشی موبایل Aura مدل A55 دو سیم‌کارت ظرفیت ۱۲۸ گیگابایت و رم ۶ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p003-1.jpg",
+    "p003-2.jpg"
+   ],
+   "viewCount": 3421,
+   "purchaseCount": 168
+  },
+  {
+   "id": "p004",
+   "category": "phone",
+   "title": "گوشی موبایل Aura مدل A55 Ultra دو سیم‌کارت ظرفیت ۵۱۲ گیگابایت و رم ۱۲ گیگابایت",
+   "description": "گوشی Aura A55 Ultra با صفحه‌نمایش ۶.۹ اینچی، رم ۱۲ گیگابایت و حافظه داخلی ۵۱۲ گیگابایت برای کار، بازی و عکاسی طراحی شده است. دوربین سه‌گانه با پایدارساز تصویر، باتری پرظرفیت با شارژ سریع و پردازنده قدرتمند، تجربه‌ای روان و بدون تأخیر می‌دهد. رنگ بنفش؛ ضمانت اصالت و ۱۸ ماه گارانتی.",
+   "price": 48900000,
+   "stock": 120,
+   "tags": [
+    "گوشی",
+    "موبایل",
+    "گوشی هوشمند",
+    "Aura",
+    "بنفش"
+   ],
+   "options": {
+    "brand": "Aura",
+    "color": "بنفش",
+    "ram": "۱۲ گیگابایت",
+    "storage": "۵۱۲ گیگابایت",
+    "screen_size": 6.9
+   },
+   "metaTitle": "خرید گوشی موبایل Aura مدل A55 Ultra دو سیم‌کارت… | زرین‌شاپ",
+   "metaDescription": "گوشی موبایل Aura مدل A55 Ultra دو سیم‌کارت ظرفیت ۵۱۲ گیگابایت و رم ۱۲ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p004-1.jpg",
+    "p004-2.jpg"
+   ],
+   "viewCount": 1028,
+   "purchaseCount": 79
+  },
+  {
+   "id": "p005",
+   "category": "phone",
+   "title": "گوشی موبایل Zigma مدل Z9 دو سیم‌کارت ظرفیت ۶۴ گیگابایت و رم ۴ گیگابایت",
+   "description": "گوشی Zigma Z9 با صفحه‌نمایش ۶.۱ اینچی، رم ۴ گیگابایت و حافظه داخلی ۶۴ گیگابایت برای کار، بازی و عکاسی طراحی شده است. دوربین سه‌گانه با پایدارساز تصویر، باتری پرظرفیت با شارژ سریع و پردازنده قدرتمند، تجربه‌ای روان و بدون تأخیر می‌دهد. رنگ سفید؛ ضمانت اصالت و ۱۸ ماه گارانتی.",
+   "price": 8900000,
+   "stock": 3,
+   "tags": [
+    "گوشی",
+    "موبایل",
+    "گوشی هوشمند",
+    "Zigma",
+    "سفید"
+   ],
+   "options": {
+    "brand": "Zigma",
+    "color": "سفید",
+    "ram": "۴ گیگابایت",
+    "storage": "۶۴ گیگابایت",
+    "screen_size": 6.1
+   },
+   "metaTitle": "خرید گوشی موبایل Zigma مدل Z9 دو سیم‌کارت ظرفیت… | زرین‌شاپ",
+   "metaDescription": "گوشی موبایل Zigma مدل Z9 دو سیم‌کارت ظرفیت ۶۴ گیگابایت و رم ۴ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p005-1.jpg",
+    "p005-2.jpg"
+   ],
+   "viewCount": 4086,
+   "purchaseCount": 240
+  },
+  {
+   "id": "p006",
+   "category": "phone",
+   "title": "گوشی موبایل Tera مدل T20 Lite دو سیم‌کارت ظرفیت ۱۲۸ گیگابایت و رم ۶ گیگابایت",
+   "description": "گوشی Tera T20 Lite با صفحه‌نمایش ۶.۶ اینچی، رم ۶ گیگابایت و حافظه داخلی ۱۲۸ گیگابایت برای کار، بازی و عکاسی طراحی شده است. دوربین سه‌گانه با پایدارساز تصویر، باتری پرظرفیت با شارژ سریع و پردازنده قدرتمند، تجربه‌ای روان و بدون تأخیر می‌دهد. رنگ طلایی؛ ضمانت اصالت و ۱۸ ماه گارانتی.",
+   "price": 12700000,
+   "stock": 48,
+   "tags": [
+    "گوشی",
+    "موبایل",
+    "گوشی هوشمند",
+    "Tera",
+    "طلایی"
+   ],
+   "options": {
+    "brand": "Tera",
+    "color": "طلایی",
+    "ram": "۶ گیگابایت",
+    "storage": "۱۲۸ گیگابایت",
+    "screen_size": 6.6
+   },
+   "metaTitle": "خرید گوشی موبایل Tera مدل T20 Lite دو سیم‌کارت… | زرین‌شاپ",
+   "metaDescription": "گوشی موبایل Tera مدل T20 Lite دو سیم‌کارت ظرفیت ۱۲۸ گیگابایت و رم ۶ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p006-1.jpg",
+    "p006-2.jpg"
+   ],
+   "viewCount": 1015,
+   "purchaseCount": 57
+  },
+  {
+   "id": "p007",
+   "category": "laptop",
+   "title": "لپ‌تاپ ۱۵.۶ اینچی Nova مدل Book 15 - Core i5، رم ۱۶، حافظه ۵۱۲ گیگابایت",
+   "description": "لپ‌تاپ Nova Book 15 با پردازنده Core i5، رم ۱۶ گیگابایت و حافظه ۵۱۲ گیگابایت پاسخگوی کارهای اداری، برنامه‌نویسی و طراحی است. صفحه‌نمایش ۱۵.۶ اینچی با رنگ‌های زنده، کیبورد با نورپردازی و باتری مناسب برای کار روزانه. رنگ نقره‌ای؛ گارانتی ۱۸ ماهه.",
+   "price": 38900000,
+   "stock": 120,
+   "tags": [
+    "لپ‌تاپ",
+    "لپ تاپ",
+    "نوت‌بوک",
+    "Nova",
+    "Core i5"
+   ],
+   "options": {
+    "brand": "Nova",
+    "color": "نقره‌ای",
+    "cpu": "Core i5",
+    "ram": "۱۶ گیگابایت",
+    "storage": "۵۱۲ گیگابایت",
+    "screen_size": 15.6
+   },
+   "metaTitle": "خرید لپ‌تاپ ۱۵.۶ اینچی Nova مدل Book 15 - Core… | زرین‌شاپ",
+   "metaDescription": "لپ‌تاپ ۱۵.۶ اینچی Nova مدل Book 15 - Core i5، رم ۱۶، حافظه ۵۱۲ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p007-1.jpg",
+    "p007-2.jpg"
+   ],
+   "viewCount": 4877,
+   "purchaseCount": 239
+  },
+  {
+   "id": "p008",
+   "category": "laptop",
+   "title": "لپ‌تاپ ۱۴ اینچی Nova مدل Book Pro 14 - Core i7، رم ۳۲، حافظه ۱ ترابایت",
+   "description": "لپ‌تاپ Nova Book Pro 14 با پردازنده Core i7، رم ۳۲ گیگابایت و حافظه ۱ ترابایت پاسخگوی کارهای اداری، برنامه‌نویسی و طراحی است. صفحه‌نمایش ۱۴ اینچی با رنگ‌های زنده، کیبورد با نورپردازی و باتری مناسب برای کار روزانه. رنگ خاکستری؛ گارانتی ۱۸ ماهه.",
+   "price": 72500000,
+   "stock": 20,
+   "tags": [
+    "لپ‌تاپ",
+    "لپ تاپ",
+    "نوت‌بوک",
+    "Nova",
+    "Core i7"
+   ],
+   "options": {
+    "brand": "Nova",
+    "color": "خاکستری",
+    "cpu": "Core i7",
+    "ram": "۳۲ گیگابایت",
+    "storage": "۱۰۲۴ گیگابایت",
+    "screen_size": 14
+   },
+   "metaTitle": "خرید لپ‌تاپ ۱۴ اینچی Nova مدل Book Pro 14… | زرین‌شاپ",
+   "metaDescription": "لپ‌تاپ ۱۴ اینچی Nova مدل Book Pro 14 - Core i7، رم ۳۲، حافظه ۱ ترابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p008-1.jpg",
+    "p008-2.jpg"
+   ],
+   "viewCount": 608,
+   "purchaseCount": 26
+  },
+  {
+   "id": "p009",
+   "category": "laptop",
+   "title": "لپ‌تاپ ۱۳.۳ اینچی Aura مدل Slim 13 - Core i5، رم ۸، حافظه ۲۵۶ گیگابایت",
+   "description": "لپ‌تاپ Aura Slim 13 با پردازنده Core i5، رم ۸ گیگابایت و حافظه ۲۵۶ گیگابایت پاسخگوی کارهای اداری، برنامه‌نویسی و طراحی است. صفحه‌نمایش ۱۳.۳ اینچی با رنگ‌های زنده، کیبورد با نورپردازی و باتری مناسب برای کار روزانه. رنگ نقره‌ای؛ گارانتی ۱۸ ماهه.",
+   "price": 29900000,
+   "stock": 60,
+   "tags": [
+    "لپ‌تاپ",
+    "لپ تاپ",
+    "نوت‌بوک",
+    "Aura",
+    "Core i5"
+   ],
+   "options": {
+    "brand": "Aura",
+    "color": "نقره‌ای",
+    "cpu": "Core i5",
+    "ram": "۸ گیگابایت",
+    "storage": "۲۵۶ گیگابایت",
+    "screen_size": 13.3
+   },
+   "metaTitle": "خرید لپ‌تاپ ۱۳.۳ اینچی Aura مدل Slim 13 - Core… | زرین‌شاپ",
+   "metaDescription": "لپ‌تاپ ۱۳.۳ اینچی Aura مدل Slim 13 - Core i5، رم ۸، حافظه ۲۵۶ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p009-1.jpg",
+    "p009-2.jpg"
+   ],
+   "viewCount": 1120,
+   "purchaseCount": 35
+  },
+  {
+   "id": "p010",
+   "category": "laptop",
+   "title": "لپ‌تاپ ۱۵.۶ اینچی Zigma مدل Gamer X - Ryzen 7، رم ۱۶، حافظه ۱ ترابایت",
+   "description": "لپ‌تاپ Zigma Gamer X با پردازنده Ryzen 7، رم ۱۶ گیگابایت و حافظه ۱ ترابایت پاسخگوی کارهای اداری، برنامه‌نویسی و طراحی است. صفحه‌نمایش ۱۵.۶ اینچی با رنگ‌های زنده، کیبورد با نورپردازی و باتری مناسب برای کار روزانه. رنگ مشکی؛ گارانتی ۱۸ ماهه.",
+   "price": 64000000,
+   "stock": 90,
+   "tags": [
+    "لپ‌تاپ",
+    "لپ تاپ",
+    "نوت‌بوک",
+    "Zigma",
+    "Ryzen 7"
+   ],
+   "options": {
+    "brand": "Zigma",
+    "color": "مشکی",
+    "cpu": "Ryzen 7",
+    "ram": "۱۶ گیگابایت",
+    "storage": "۱۰۲۴ گیگابایت",
+    "screen_size": 15.6
+   },
+   "metaTitle": "خرید لپ‌تاپ ۱۵.۶ اینچی Zigma مدل Gamer X… | زرین‌شاپ",
+   "metaDescription": "لپ‌تاپ ۱۵.۶ اینچی Zigma مدل Gamer X - Ryzen 7، رم ۱۶، حافظه ۱ ترابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p010-1.jpg",
+    "p010-2.jpg"
+   ],
+   "viewCount": 354,
+   "purchaseCount": 12
+  },
+  {
+   "id": "p011",
+   "category": "laptop",
+   "title": "لپ‌تاپ ۱۴ اینچی Tera مدل Air 14 - Ryzen 5، رم ۱۶، حافظه ۵۱۲ گیگابایت",
+   "description": "لپ‌تاپ Tera Air 14 با پردازنده Ryzen 5، رم ۱۶ گیگابایت و حافظه ۵۱۲ گیگابایت پاسخگوی کارهای اداری، برنامه‌نویسی و طراحی است. صفحه‌نمایش ۱۴ اینچی با رنگ‌های زنده، کیبورد با نورپردازی و باتری مناسب برای کار روزانه. رنگ آبی؛ گارانتی ۱۸ ماهه.",
+   "price": 34500000,
+   "stock": 48,
+   "tags": [
+    "لپ‌تاپ",
+    "لپ تاپ",
+    "نوت‌بوک",
+    "Tera",
+    "Ryzen 5"
+   ],
+   "options": {
+    "brand": "Tera",
+    "color": "آبی",
+    "cpu": "Ryzen 5",
+    "ram": "۱۶ گیگابایت",
+    "storage": "۵۱۲ گیگابایت",
+    "screen_size": 14
+   },
+   "metaTitle": "خرید لپ‌تاپ ۱۴ اینچی Tera مدل Air 14 - Ryzen 5… | زرین‌شاپ",
+   "metaDescription": "لپ‌تاپ ۱۴ اینچی Tera مدل Air 14 - Ryzen 5، رم ۱۶، حافظه ۵۱۲ گیگابایت با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p011-1.jpg",
+    "p011-2.jpg"
+   ],
+   "viewCount": 2117,
+   "purchaseCount": 204
+  },
+  {
+   "id": "p012",
+   "category": "audio",
+   "title": "هدفون بلوتوثی Aura مدل Studio 700 با حذف نویز فعال",
+   "description": "هدفون Aura Studio 700 با کیفیت صدای شفاف و باس قدرتمند، اتصال بی‌سیم پایدار و طراحی راحت برای استفاده طولانی‌مدت. قابلیت حذف نویز فعال محیط‌های شلوغ را ساکت می‌کند. رنگ مشکی؛ ۱۲ ماه گارانتی.",
+   "price": 6900000,
+   "stock": 20,
+   "tags": [
+    "هدفون",
+    "هندزفری",
+    "ایربادز",
+    "Aura",
+    "بلوتوثی"
+   ],
+   "options": {
+    "brand": "Aura",
+    "color": "مشکی",
+    "connection": "بی‌سیم",
+    "noise_cancelling": true
+   },
+   "metaTitle": "خرید هدفون بلوتوثی Aura مدل Studio 700 با حذف… | زرین‌شاپ",
+   "metaDescription": "هدفون بلوتوثی Aura مدل Studio 700 با حذف نویز فعال با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p012-1.jpg",
+    "p012-2.jpg"
+   ],
+   "viewCount": 913,
+   "purchaseCount": 52
+  },
+  {
+   "id": "p013",
+   "category": "audio",
+   "title": "هدفون بلوتوثی Zigma مدل BassX",
+   "description": "هدفون Zigma BassX با کیفیت صدای شفاف و باس قدرتمند، اتصال بی‌سیم پایدار و طراحی راحت برای استفاده طولانی‌مدت. رنگ قرمز؛ ۱۲ ماه گارانتی.",
+   "price": 2400000,
+   "stock": 5,
+   "tags": [
+    "هدفون",
+    "هندزفری",
+    "ایربادز",
+    "Zigma",
+    "بلوتوثی"
+   ],
+   "options": {
+    "brand": "Zigma",
+    "color": "قرمز",
+    "connection": "بی‌سیم",
+    "noise_cancelling": false
+   },
+   "metaTitle": "خرید هدفون بلوتوثی Zigma مدل BassX | زرین‌شاپ",
+   "metaDescription": "هدفون بلوتوثی Zigma مدل BassX با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p013-1.jpg",
+    "p013-2.jpg"
+   ],
+   "viewCount": 702,
+   "purchaseCount": 77
+  },
+  {
+   "id": "p014",
+   "category": "audio",
+   "title": "هدفون سیمی Pardis مدل Wired Pro",
+   "description": "هدفون Pardis Wired Pro با کیفیت صدای شفاف و باس قدرتمند، اتصال سیمی پایدار و طراحی راحت برای استفاده طولانی‌مدت. رنگ سرمه‌ای؛ ۱۲ ماه گارانتی.",
+   "price": 1300000,
+   "stock": 20,
+   "tags": [
+    "هدفون",
+    "هندزفری",
+    "ایربادز",
+    "Pardis",
+    "سیمی"
+   ],
+   "options": {
+    "brand": "Pardis",
+    "color": "سرمه‌ای",
+    "connection": "سیمی",
+    "noise_cancelling": false
+   },
+   "metaTitle": "خرید هدفون سیمی Pardis مدل Wired Pro | زرین‌شاپ",
+   "metaDescription": "هدفون سیمی Pardis مدل Wired Pro با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p014-1.jpg",
+    "p014-2.jpg"
+   ],
+   "viewCount": 684,
+   "purchaseCount": 47
+  },
+  {
+   "id": "p015",
+   "category": "audio",
+   "title": "هندزفری بلوتوثی Nova مدل Buds 3 با حذف نویز فعال",
+   "description": "هندزفری Nova Buds 3 با کیفیت صدای شفاف و باس قدرتمند، اتصال بی‌سیم پایدار و طراحی راحت برای استفاده طولانی‌مدت. قابلیت حذف نویز فعال محیط‌های شلوغ را ساکت می‌کند. رنگ سفید؛ ۱۲ ماه گارانتی.",
+   "price": 3900000,
+   "stock": 60,
+   "tags": [
+    "هدفون",
+    "هندزفری",
+    "ایربادز",
+    "Nova",
+    "بلوتوثی"
+   ],
+   "options": {
+    "brand": "Nova",
+    "color": "سفید",
+    "connection": "بی‌سیم",
+    "noise_cancelling": true
+   },
+   "metaTitle": "خرید هندزفری بلوتوثی Nova مدل Buds 3 با حذف… | زرین‌شاپ",
+   "metaDescription": "هندزفری بلوتوثی Nova مدل Buds 3 با حذف نویز فعال با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p015-1.jpg",
+    "p015-2.jpg"
+   ],
+   "viewCount": 1569,
+   "purchaseCount": 51
+  },
+  {
+   "id": "p016",
+   "category": "audio",
+   "title": "هندزفری بلوتوثی Tera مدل Pods Lite",
+   "description": "هندزفری Tera Pods Lite با کیفیت صدای شفاف و باس قدرتمند، اتصال بی‌سیم پایدار و طراحی راحت برای استفاده طولانی‌مدت. رنگ صورتی؛ ۱۲ ماه گارانتی.",
+   "price": 1700000,
+   "stock": 90,
+   "tags": [
+    "هدفون",
+    "هندزفری",
+    "ایربادز",
+    "Tera",
+    "بلوتوثی"
+   ],
+   "options": {
+    "brand": "Tera",
+    "color": "صورتی",
+    "connection": "بی‌سیم",
+    "noise_cancelling": false
+   },
+   "metaTitle": "خرید هندزفری بلوتوثی Tera مدل Pods Lite | زرین‌شاپ",
+   "metaDescription": "هندزفری بلوتوثی Tera مدل Pods Lite با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p016-1.jpg",
+    "p016-2.jpg"
+   ],
+   "viewCount": 2787,
+   "purchaseCount": 122
+  },
+  {
+   "id": "p017",
+   "category": "audio",
+   "title": "هندزفری بلوتوثی Pardis مدل Sport Fit",
+   "description": "هندزفری Pardis Sport Fit با کیفیت صدای شفاف و باس قدرتمند، اتصال بی‌سیم پایدار و طراحی راحت برای استفاده طولانی‌مدت. رنگ سبز؛ ۱۲ ماه گارانتی.",
+   "price": 1100000,
+   "stock": 20,
+   "tags": [
+    "هدفون",
+    "هندزفری",
+    "ایربادز",
+    "Pardis",
+    "بلوتوثی"
+   ],
+   "options": {
+    "brand": "Pardis",
+    "color": "سبز",
+    "connection": "بی‌سیم",
+    "noise_cancelling": false
+   },
+   "metaTitle": "خرید هندزفری بلوتوثی Pardis مدل Sport Fit | زرین‌شاپ",
+   "metaDescription": "هندزفری بلوتوثی Pardis مدل Sport Fit با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p017-1.jpg",
+    "p017-2.jpg"
+   ],
+   "viewCount": 1988,
+   "purchaseCount": 80
+  },
+  {
+   "id": "p018",
+   "category": "watch",
+   "title": "ساعت هوشمند Nova مدل Watch S2 بند سیلیکون",
+   "description": "ساعت هوشمند Nova Watch S2 با نمایشگر روشن و واضح، پایش ضربان قلب و خواب، و بیش از ۶۰ حالت ورزشی. بند سیلیکونی مشکی و بدنهٔ ضدآب مناسب شنا است. باتری تا ۷ روز شارژدهی دارد؛ ۱۲ ماه گارانتی.",
+   "price": 7900000,
+   "stock": 120,
+   "tags": [
+    "ساعت هوشمند",
+    "ساعت",
+    "مچ‌بند",
+    "Nova",
+    "اسمارت واچ"
+   ],
+   "options": {
+    "brand": "Nova",
+    "color": "مشکی",
+    "strap_material": "سیلیکون",
+    "waterproof": true
+   },
+   "metaTitle": "خرید ساعت هوشمند Nova مدل Watch S2 بند سیلیکون | زرین‌شاپ",
+   "metaDescription": "ساعت هوشمند Nova مدل Watch S2 بند سیلیکون با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p018-1.jpg",
+    "p018-2.jpg"
+   ],
+   "viewCount": 427,
+   "purchaseCount": 18
+  },
+  {
+   "id": "p019",
+   "category": "watch",
+   "title": "ساعت هوشمند Aura مدل Fit Band 8 بند سیلیکون",
+   "description": "ساعت هوشمند Aura Fit Band 8 با نمایشگر روشن و واضح، پایش ضربان قلب و خواب، و بیش از ۶۰ حالت ورزشی. بند سیلیکونی آبی و بدنهٔ ضدآب مناسب شنا است. باتری تا ۷ روز شارژدهی دارد؛ ۱۲ ماه گارانتی.",
+   "price": 2200000,
+   "stock": 5,
+   "tags": [
+    "ساعت هوشمند",
+    "ساعت",
+    "مچ‌بند",
+    "Aura",
+    "اسمارت واچ"
+   ],
+   "options": {
+    "brand": "Aura",
+    "color": "آبی",
+    "strap_material": "سیلیکون",
+    "waterproof": true
+   },
+   "metaTitle": "خرید ساعت هوشمند Aura مدل Fit Band 8 بند سیلیکون | زرین‌شاپ",
+   "metaDescription": "ساعت هوشمند Aura مدل Fit Band 8 بند سیلیکون با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p019-1.jpg",
+    "p019-2.jpg"
+   ],
+   "viewCount": 2044,
+   "purchaseCount": 237
+  },
+  {
+   "id": "p020",
+   "category": "watch",
+   "title": "ساعت هوشمند Zigma مدل Classic بند چرم",
+   "description": "ساعت هوشمند Zigma Classic با نمایشگر روشن و واضح، پایش ضربان قلب و خواب، و بیش از ۶۰ حالت ورزشی. بند چرمی قهوه‌ای برای استفادهٔ روزمره مناسب است. باتری تا ۷ روز شارژدهی دارد؛ ۱۲ ماه گارانتی.",
+   "price": 5400000,
+   "stock": 0,
+   "tags": [
+    "ساعت هوشمند",
+    "ساعت",
+    "مچ‌بند",
+    "Zigma",
+    "اسمارت واچ"
+   ],
+   "options": {
+    "brand": "Zigma",
+    "color": "قهوه‌ای",
+    "strap_material": "چرم",
+    "waterproof": false
+   },
+   "metaTitle": "خرید ساعت هوشمند Zigma مدل Classic بند چرم | زرین‌شاپ",
+   "metaDescription": "ساعت هوشمند Zigma مدل Classic بند چرم با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p020-1.jpg",
+    "p020-2.jpg"
+   ],
+   "viewCount": 369,
+   "purchaseCount": 2
+  },
+  {
+   "id": "p021",
+   "category": "watch",
+   "title": "ساعت هوشمند Tera مدل Ultra 49 بند استیل",
+   "description": "ساعت هوشمند Tera Ultra 49 با نمایشگر روشن و واضح، پایش ضربان قلب و خواب، و بیش از ۶۰ حالت ورزشی. بند استیلی نقره‌ای و بدنهٔ ضدآب مناسب شنا است. باتری تا ۷ روز شارژدهی دارد؛ ۱۲ ماه گارانتی.",
+   "price": 12800000,
+   "stock": 90,
+   "tags": [
+    "ساعت هوشمند",
+    "ساعت",
+    "مچ‌بند",
+    "Tera",
+    "اسمارت واچ"
+   ],
+   "options": {
+    "brand": "Tera",
+    "color": "نقره‌ای",
+    "strap_material": "استیل",
+    "waterproof": true
+   },
+   "metaTitle": "خرید ساعت هوشمند Tera مدل Ultra 49 بند استیل | زرین‌شاپ",
+   "metaDescription": "ساعت هوشمند Tera مدل Ultra 49 بند استیل با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p021-1.jpg",
+    "p021-2.jpg"
+   ],
+   "viewCount": 1308,
+   "purchaseCount": 86
+  },
+  {
+   "id": "p022",
+   "category": "watch",
+   "title": "ساعت هوشمند Pardis مدل Kids Watch بند سیلیکون",
+   "description": "ساعت هوشمند Pardis Kids Watch با نمایشگر روشن و واضح، پایش ضربان قلب و خواب، و بیش از ۶۰ حالت ورزشی. بند سیلیکونی صورتی و بدنهٔ ضدآب مناسب شنا است. باتری تا ۷ روز شارژدهی دارد؛ ۱۲ ماه گارانتی.",
+   "price": 1900000,
+   "stock": 35,
+   "tags": [
+    "ساعت هوشمند",
+    "ساعت",
+    "مچ‌بند",
+    "Pardis",
+    "اسمارت واچ"
+   ],
+   "options": {
+    "brand": "Pardis",
+    "color": "صورتی",
+    "strap_material": "سیلیکون",
+    "waterproof": true
+   },
+   "metaTitle": "خرید ساعت هوشمند Pardis مدل Kids Watch بند… | زرین‌شاپ",
+   "metaDescription": "ساعت هوشمند Pardis مدل Kids Watch بند سیلیکون با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p022-1.jpg",
+    "p022-2.jpg"
+   ],
+   "viewCount": 1237,
+   "purchaseCount": 21
+  },
+  {
+   "id": "p023",
+   "category": "mens",
+   "title": "تی‌شرت مردانه آستین کوتاه سفید برند آریاپوش",
+   "description": "تی‌شرت مردانه آستین کوتاه از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ سفید؛ موجود در سایزهای M، L، XL.",
+   "price": 249000,
+   "stock": 48,
+   "tags": [
+    "تی‌شرت",
+    "آریاپوش",
+    "سفید",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "سفید",
+    "size": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید تی‌شرت مردانه آستین کوتاه سفید برند آریاپوش | زرین‌شاپ",
+   "metaDescription": "تی‌شرت مردانه آستین کوتاه سفید برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p023-1.jpg",
+    "p023-2.jpg"
+   ],
+   "viewCount": 751,
+   "purchaseCount": 26
+  },
+  {
+   "id": "p024",
+   "category": "mens",
+   "title": "تی‌شرت مردانه یقه گرد سرمه‌ای برند نخ‌ریس",
+   "description": "تی‌شرت مردانه یقه گرد از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ سرمه‌ای؛ موجود در سایزهای M، L، XL.",
+   "price": 289000,
+   "stock": 3,
+   "tags": [
+    "تی‌شرت",
+    "نخ‌ریس",
+    "سرمه‌ای",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "نخ‌ریس",
+    "color": "سرمه‌ای",
+    "size": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید تی‌شرت مردانه یقه گرد سرمه‌ای برند نخ‌ریس | زرین‌شاپ",
+   "metaDescription": "تی‌شرت مردانه یقه گرد سرمه‌ای برند نخ‌ریس با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p024-1.jpg",
+    "p024-2.jpg"
+   ],
+   "viewCount": 695,
+   "purchaseCount": 4
+  },
+  {
+   "id": "p025",
+   "category": "mens",
+   "title": "پولوشرت مردانه آبی برند مدآرا",
+   "description": "پولوشرت مردانه از جنس پلی‌استر با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ آبی؛ موجود در سایزهای M، L، XL.",
+   "price": 420000,
+   "stock": 12,
+   "tags": [
+    "پولوشرت",
+    "مدآرا",
+    "آبی",
+    "پلی‌استر",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "آبی",
+    "size": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "fabric": "پلی‌استر"
+   },
+   "metaTitle": "خرید پولوشرت مردانه آبی برند مدآرا | زرین‌شاپ",
+   "metaDescription": "پولوشرت مردانه آبی برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p025-1.jpg",
+    "p025-2.jpg"
+   ],
+   "viewCount": 594,
+   "purchaseCount": 0
+  },
+  {
+   "id": "p026",
+   "category": "mens",
+   "title": "هودی مردانه پشمی خاکستری برند پارس‌مد",
+   "description": "هودی مردانه پشمی از جنس پشمی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ خاکستری؛ موجود در سایزهای M، L، XL.",
+   "price": 980000,
+   "stock": 90,
+   "tags": [
+    "هودی",
+    "پارس‌مد",
+    "خاکستری",
+    "پشمی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "پارس‌مد",
+    "color": "خاکستری",
+    "size": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "fabric": "پشمی"
+   },
+   "metaTitle": "خرید هودی مردانه پشمی خاکستری برند پارس‌مد | زرین‌شاپ",
+   "metaDescription": "هودی مردانه پشمی خاکستری برند پارس‌مد با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p026-1.jpg",
+    "p026-2.jpg"
+   ],
+   "viewCount": 2602,
+   "purchaseCount": 174
+  },
+  {
+   "id": "p027",
+   "category": "mens",
+   "title": "سویشرت مردانه ساده مشکی برند رادین",
+   "description": "سویشرت مردانه ساده از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ مشکی؛ موجود در سایزهای M، L، XL.",
+   "price": 760000,
+   "stock": 48,
+   "tags": [
+    "سویشرت",
+    "رادین",
+    "مشکی",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "رادین",
+    "color": "مشکی",
+    "size": [
+     "M",
+     "L",
+     "XL"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید سویشرت مردانه ساده مشکی برند رادین | زرین‌شاپ",
+   "metaDescription": "سویشرت مردانه ساده مشکی برند رادین با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p027-1.jpg",
+    "p027-2.jpg"
+   ],
+   "viewCount": 2279,
+   "purchaseCount": 130
+  },
+  {
+   "id": "p028",
+   "category": "mens",
+   "title": "شلوار جین مردانه سرمه‌ای برند آریاپوش",
+   "description": "شلوار جین مردانه از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ سرمه‌ای؛ موجود در سایزهای L، XL، XXL.",
+   "price": 890000,
+   "stock": 20,
+   "tags": [
+    "شلوار",
+    "آریاپوش",
+    "سرمه‌ای",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "سرمه‌ای",
+    "size": [
+     "L",
+     "XL",
+     "XXL"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید شلوار جین مردانه سرمه‌ای برند آریاپوش | زرین‌شاپ",
+   "metaDescription": "شلوار جین مردانه سرمه‌ای برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p028-1.jpg",
+    "p028-2.jpg"
+   ],
+   "viewCount": 693,
+   "purchaseCount": 30
+  },
+  {
+   "id": "p029",
+   "category": "mens",
+   "title": "شلوار کتان مردانه کرم برند مدآرا",
+   "description": "شلوار کتان مردانه از جنس کتان با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ کرم؛ موجود در سایزهای L، XL، XXL.",
+   "price": 640000,
+   "stock": 120,
+   "tags": [
+    "شلوار",
+    "مدآرا",
+    "کرم",
+    "کتان",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "کرم",
+    "size": [
+     "L",
+     "XL",
+     "XXL"
+    ],
+    "fabric": "کتان"
+   },
+   "metaTitle": "خرید شلوار کتان مردانه کرم برند مدآرا | زرین‌شاپ",
+   "metaDescription": "شلوار کتان مردانه کرم برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p029-1.jpg",
+    "p029-2.jpg"
+   ],
+   "viewCount": 883,
+   "purchaseCount": 25
+  },
+  {
+   "id": "p030",
+   "category": "womens",
+   "title": "پیراهن مجلسی زنانه ماکسی سبز برند مدآرا",
+   "description": "پیراهن مجلسی زنانه ماکسی از جنس پلی‌استر با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ سبز؛ موجود در سایزهای S، M، L.",
+   "price": 1450000,
+   "stock": 0,
+   "tags": [
+    "پیراهن",
+    "مدآرا",
+    "سبز",
+    "پلی‌استر",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "سبز",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "پلی‌استر"
+   },
+   "metaTitle": "خرید پیراهن مجلسی زنانه ماکسی سبز برند مدآرا | زرین‌شاپ",
+   "metaDescription": "پیراهن مجلسی زنانه ماکسی سبز برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p030-1.jpg",
+    "p030-2.jpg"
+   ],
+   "viewCount": 923,
+   "purchaseCount": 36
+  },
+  {
+   "id": "p031",
+   "category": "womens",
+   "title": "پیراهن کوتاه گلدار زنانه صورتی برند نخ‌ریس",
+   "description": "پیراهن کوتاه گلدار زنانه از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ صورتی؛ موجود در سایزهای S، M، L.",
+   "price": 690000,
+   "stock": 5,
+   "tags": [
+    "پیراهن",
+    "نخ‌ریس",
+    "صورتی",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "نخ‌ریس",
+    "color": "صورتی",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید پیراهن کوتاه گلدار زنانه صورتی برند نخ‌ریس | زرین‌شاپ",
+   "metaDescription": "پیراهن کوتاه گلدار زنانه صورتی برند نخ‌ریس با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p031-1.jpg",
+    "p031-2.jpg"
+   ],
+   "viewCount": 2140,
+   "purchaseCount": 259
+  },
+  {
+   "id": "p032",
+   "category": "womens",
+   "title": "تاپ زنانه نخی سفید برند آریاپوش",
+   "description": "تاپ زنانه نخی از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ سفید؛ موجود در سایزهای S، M، L.",
+   "price": 210000,
+   "stock": 120,
+   "tags": [
+    "تاپ",
+    "آریاپوش",
+    "سفید",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "سفید",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید تاپ زنانه نخی سفید برند آریاپوش | زرین‌شاپ",
+   "metaDescription": "تاپ زنانه نخی سفید برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p032-1.jpg",
+    "p032-2.jpg"
+   ],
+   "viewCount": 586,
+   "purchaseCount": 24
+  },
+  {
+   "id": "p033",
+   "category": "womens",
+   "title": "بلوز زنانه آستین کوتاه بنفش برند رادین",
+   "description": "بلوز زنانه آستین کوتاه از جنس پلی‌استر با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ بنفش؛ موجود در سایزهای S، M، L.",
+   "price": 330000,
+   "stock": 90,
+   "tags": [
+    "بلوز",
+    "رادین",
+    "بنفش",
+    "پلی‌استر",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "رادین",
+    "color": "بنفش",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "پلی‌استر"
+   },
+   "metaTitle": "خرید بلوز زنانه آستین کوتاه بنفش برند رادین | زرین‌شاپ",
+   "metaDescription": "بلوز زنانه آستین کوتاه بنفش برند رادین با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p033-1.jpg",
+    "p033-2.jpg"
+   ],
+   "viewCount": 897,
+   "purchaseCount": 17
+  },
+  {
+   "id": "p034",
+   "category": "womens",
+   "title": "هودی زنانه کرپ صورتی برند پارس‌مد",
+   "description": "هودی زنانه کرپ از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ صورتی؛ موجود در سایزهای S، M، L.",
+   "price": 840000,
+   "stock": 90,
+   "tags": [
+    "هودی",
+    "پارس‌مد",
+    "صورتی",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "پارس‌مد",
+    "color": "صورتی",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید هودی زنانه کرپ صورتی برند پارس‌مد | زرین‌شاپ",
+   "metaDescription": "هودی زنانه کرپ صورتی برند پارس‌مد با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p034-1.jpg",
+    "p034-2.jpg"
+   ],
+   "viewCount": 168,
+   "purchaseCount": 7
+  },
+  {
+   "id": "p035",
+   "category": "womens",
+   "title": "شلوار زنانه راسته مشکی برند مدآرا",
+   "description": "شلوار زنانه راسته از جنس پلی‌استر با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ مشکی؛ موجود در سایزهای S، M، L.",
+   "price": 720000,
+   "stock": 8,
+   "tags": [
+    "شلوار",
+    "مدآرا",
+    "مشکی",
+    "پلی‌استر",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "مشکی",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "پلی‌استر"
+   },
+   "metaTitle": "خرید شلوار زنانه راسته مشکی برند مدآرا | زرین‌شاپ",
+   "metaDescription": "شلوار زنانه راسته مشکی برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p035-1.jpg",
+    "p035-2.jpg"
+   ],
+   "viewCount": 609,
+   "purchaseCount": 6
+  },
+  {
+   "id": "p036",
+   "category": "womens",
+   "title": "شلوار جین زنانه مام‌فیت آبی برند آریاپوش",
+   "description": "شلوار جین زنانه مام‌فیت از جنس نخی با دوخت مقاوم و برش استاندارد. پارچهٔ نرم و قابل‌شستشو، مناسب استفادهٔ روزانه در تمام فصل‌ها. رنگ آبی؛ موجود در سایزهای S، M، L.",
+   "price": 930000,
+   "stock": 5,
+   "tags": [
+    "شلوار",
+    "آریاپوش",
+    "آبی",
+    "نخی",
+    "پوشاک"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "آبی",
+    "size": [
+     "S",
+     "M",
+     "L"
+    ],
+    "fabric": "نخی"
+   },
+   "metaTitle": "خرید شلوار جین زنانه مام‌فیت آبی برند آریاپوش | زرین‌شاپ",
+   "metaDescription": "شلوار جین زنانه مام‌فیت آبی برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p036-1.jpg",
+    "p036-2.jpg"
+   ],
+   "viewCount": 566,
+   "purchaseCount": 31
+  },
+  {
+   "id": "p037",
+   "category": "shoes",
+   "title": "کفش کتانی مردانه مخصوص پیاده‌روی سرمه‌ای برند آریاپوش",
+   "description": "کفش کتانی مردانه مخصوص پیاده‌روی با زیره طبی و ضدلغزش، رویهٔ پارچه‌ای و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ سرمه‌ای؛ موجود در سایزهای ۴۱، ۴۲، ۴۳، ۴۴.",
+   "price": 1290000,
+   "stock": 8,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "آریاپوش",
+    "سرمه‌ای"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "سرمه‌ای",
+    "size": [
+     "۴۱",
+     "۴۲",
+     "۴۳",
+     "۴۴"
+    ],
+    "material": "پارچه‌ای"
+   },
+   "metaTitle": "خرید کفش کتانی مردانه مخصوص پیاده‌روی سرمه‌ای… | زرین‌شاپ",
+   "metaDescription": "کفش کتانی مردانه مخصوص پیاده‌روی سرمه‌ای برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p037-1.jpg",
+    "p037-2.jpg"
+   ],
+   "viewCount": 993,
+   "purchaseCount": 27
+  },
+  {
+   "id": "p038",
+   "category": "shoes",
+   "title": "کفش اسپرت زنانه سبک صورتی برند نخ‌ریس",
+   "description": "کفش اسپرت زنانه سبک با زیره طبی و ضدلغزش، رویهٔ پارچه‌ای و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ صورتی؛ موجود در سایزهای ۳۸، ۳۹، ۴۰.",
+   "price": 1090000,
+   "stock": 60,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "نخ‌ریس",
+    "صورتی"
+   ],
+   "options": {
+    "brand": "نخ‌ریس",
+    "color": "صورتی",
+    "size": [
+     "۳۸",
+     "۳۹",
+     "۴۰"
+    ],
+    "material": "پارچه‌ای"
+   },
+   "metaTitle": "خرید کفش اسپرت زنانه سبک صورتی برند نخ‌ریس | زرین‌شاپ",
+   "metaDescription": "کفش اسپرت زنانه سبک صورتی برند نخ‌ریس با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p038-1.jpg",
+    "p038-2.jpg"
+   ],
+   "viewCount": 600,
+   "purchaseCount": 12
+  },
+  {
+   "id": "p039",
+   "category": "shoes",
+   "title": "کفش رانینگ مردانه مشکی برند رادین",
+   "description": "کفش رانینگ مردانه با زیره طبی و ضدلغزش، رویهٔ پارچه‌ای و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ مشکی؛ موجود در سایزهای ۴۱، ۴۲، ۴۳، ۴۴، ۴۵.",
+   "price": 1890000,
+   "stock": 20,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "رادین",
+    "مشکی"
+   ],
+   "options": {
+    "brand": "رادین",
+    "color": "مشکی",
+    "size": [
+     "۴۱",
+     "۴۲",
+     "۴۳",
+     "۴۴",
+     "۴۵"
+    ],
+    "material": "پارچه‌ای"
+   },
+   "metaTitle": "خرید کفش رانینگ مردانه مشکی برند رادین | زرین‌شاپ",
+   "metaDescription": "کفش رانینگ مردانه مشکی برند رادین با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p039-1.jpg",
+    "p039-2.jpg"
+   ],
+   "viewCount": 1810,
+   "purchaseCount": 85
+  },
+  {
+   "id": "p040",
+   "category": "shoes",
+   "title": "کفش راحتی زنانه سفید برند پارس‌مد",
+   "description": "کفش راحتی زنانه با زیره طبی و ضدلغزش، رویهٔ چرم مصنوعی و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ سفید؛ موجود در سایزهای ۳۸، ۳۹، ۴۰.",
+   "price": 980000,
+   "stock": 90,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "پارس‌مد",
+    "سفید"
+   ],
+   "options": {
+    "brand": "پارس‌مد",
+    "color": "سفید",
+    "size": [
+     "۳۸",
+     "۳۹",
+     "۴۰"
+    ],
+    "material": "چرم مصنوعی"
+   },
+   "metaTitle": "خرید کفش راحتی زنانه سفید برند پارس‌مد | زرین‌شاپ",
+   "metaDescription": "کفش راحتی زنانه سفید برند پارس‌مد با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p040-1.jpg",
+    "p040-2.jpg"
+   ],
+   "viewCount": 1228,
+   "purchaseCount": 69
+  },
+  {
+   "id": "p041",
+   "category": "shoes",
+   "title": "کفش روزمره مردانه چرم قهوه‌ای برند مدآرا",
+   "description": "کفش روزمره مردانه چرم با زیره طبی و ضدلغزش، رویهٔ چرم طبیعی و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ قهوه‌ای؛ موجود در سایزهای ۴۱، ۴۲، ۴۳.",
+   "price": 2450000,
+   "stock": 20,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "مدآرا",
+    "قهوه‌ای"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "قهوه‌ای",
+    "size": [
+     "۴۱",
+     "۴۲",
+     "۴۳"
+    ],
+    "material": "چرم طبیعی"
+   },
+   "metaTitle": "خرید کفش روزمره مردانه چرم قهوه‌ای برند مدآرا | زرین‌شاپ",
+   "metaDescription": "کفش روزمره مردانه چرم قهوه‌ای برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p041-1.jpg",
+    "p041-2.jpg"
+   ],
+   "viewCount": 740,
+   "purchaseCount": 27
+  },
+  {
+   "id": "p042",
+   "category": "shoes",
+   "title": "کفش ورزشی بچگانه قرمز برند آریاپوش",
+   "description": "کفش ورزشی بچگانه با زیره طبی و ضدلغزش، رویهٔ پارچه‌ای و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ قرمز؛ موجود در سایزهای ۳۸، ۳۹.",
+   "price": 690000,
+   "stock": 0,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "آریاپوش",
+    "قرمز"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "قرمز",
+    "size": [
+     "۳۸",
+     "۳۹"
+    ],
+    "material": "پارچه‌ای"
+   },
+   "metaTitle": "خرید کفش ورزشی بچگانه قرمز برند آریاپوش | زرین‌شاپ",
+   "metaDescription": "کفش ورزشی بچگانه قرمز برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p042-1.jpg",
+    "p042-2.jpg"
+   ],
+   "viewCount": 1603,
+   "purchaseCount": 229
+  },
+  {
+   "id": "p043",
+   "category": "shoes",
+   "title": "کفش اسنیکر ساقدار آبی برند رادین",
+   "description": "کفش اسنیکر ساقدار با زیره طبی و ضدلغزش، رویهٔ چرم مصنوعی و طراحی سبک برای راحتی در پیاده‌روی و استفادهٔ روزمره. رنگ آبی؛ موجود در سایزهای ۴۰، ۴۱، ۴۲، ۴۳.",
+   "price": 1590000,
+   "stock": 3,
+   "tags": [
+    "کفش",
+    "کتانی",
+    "کفش ورزشی",
+    "رادین",
+    "آبی"
+   ],
+   "options": {
+    "brand": "رادین",
+    "color": "آبی",
+    "size": [
+     "۴۰",
+     "۴۱",
+     "۴۲",
+     "۴۳"
+    ],
+    "material": "چرم مصنوعی"
+   },
+   "metaTitle": "خرید کفش اسنیکر ساقدار آبی برند رادین | زرین‌شاپ",
+   "metaDescription": "کفش اسنیکر ساقدار آبی برند رادین با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p043-1.jpg",
+    "p043-2.jpg"
+   ],
+   "viewCount": 959,
+   "purchaseCount": 60
+  },
+  {
+   "id": "p044",
+   "category": "bags",
+   "title": "کوله‌پشتی لپ‌تاپ ضدآب سرمه‌ای برند رادین",
+   "description": "کوله‌پشتی لپ‌تاپ ضدآب با ظرفیت ۲۵ لیتر و جنس پلی‌استر ضدآب. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ سرمه‌ای؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 890000,
+   "stock": 120,
+   "tags": [
+    "کیف",
+    "کوله‌پشتی",
+    "رادین",
+    "سرمه‌ای",
+    "پلی‌استر ضدآب"
+   ],
+   "options": {
+    "brand": "رادین",
+    "color": "سرمه‌ای",
+    "material": "پلی‌استر ضدآب",
+    "capacity": 25
+   },
+   "metaTitle": "خرید کوله‌پشتی لپ‌تاپ ضدآب سرمه‌ای برند رادین | زرین‌شاپ",
+   "metaDescription": "کوله‌پشتی لپ‌تاپ ضدآب سرمه‌ای برند رادین با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p044-1.jpg",
+    "p044-2.jpg"
+   ],
+   "viewCount": 1013,
+   "purchaseCount": 27
+  },
+  {
+   "id": "p045",
+   "category": "bags",
+   "title": "کوله‌پشتی کوهنوردی سبز برند پارس‌مد",
+   "description": "کوله‌پشتی کوهنوردی با ظرفیت ۴۰ لیتر و جنس پلی‌استر ضدآب. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ سبز؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 1750000,
+   "stock": 90,
+   "tags": [
+    "کیف",
+    "کوله‌پشتی",
+    "پارس‌مد",
+    "سبز",
+    "پلی‌استر ضدآب"
+   ],
+   "options": {
+    "brand": "پارس‌مد",
+    "color": "سبز",
+    "material": "پلی‌استر ضدآب",
+    "capacity": 40
+   },
+   "metaTitle": "خرید کوله‌پشتی کوهنوردی سبز برند پارس‌مد | زرین‌شاپ",
+   "metaDescription": "کوله‌پشتی کوهنوردی سبز برند پارس‌مد با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p045-1.jpg",
+    "p045-2.jpg"
+   ],
+   "viewCount": 1525,
+   "purchaseCount": 70
+  },
+  {
+   "id": "p046",
+   "category": "bags",
+   "title": "کوله‌پشتی مدرسه قرمز برند آریاپوش",
+   "description": "کوله‌پشتی مدرسه با ظرفیت ۱۸ لیتر و جنس پارچه‌ای. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ قرمز؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 520000,
+   "stock": 12,
+   "tags": [
+    "کیف",
+    "کوله‌پشتی",
+    "آریاپوش",
+    "قرمز",
+    "پارچه‌ای"
+   ],
+   "options": {
+    "brand": "آریاپوش",
+    "color": "قرمز",
+    "material": "پارچه‌ای",
+    "capacity": 18
+   },
+   "metaTitle": "خرید کوله‌پشتی مدرسه قرمز برند آریاپوش | زرین‌شاپ",
+   "metaDescription": "کوله‌پشتی مدرسه قرمز برند آریاپوش با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p046-1.jpg",
+    "p046-2.jpg"
+   ],
+   "viewCount": 254,
+   "purchaseCount": 0
+  },
+  {
+   "id": "p047",
+   "category": "bags",
+   "title": "کیف دوشی زنانه چرم قهوه‌ای برند مدآرا",
+   "description": "کیف دوشی زنانه چرم با ظرفیت ۶ لیتر و جنس چرم طبیعی. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ قهوه‌ای؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 2150000,
+   "stock": 35,
+   "tags": [
+    "کیف",
+    "کیف زنانه",
+    "مدآرا",
+    "قهوه‌ای",
+    "چرم طبیعی"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "قهوه‌ای",
+    "material": "چرم طبیعی",
+    "capacity": 6
+   },
+   "metaTitle": "خرید کیف دوشی زنانه چرم قهوه‌ای برند مدآرا | زرین‌شاپ",
+   "metaDescription": "کیف دوشی زنانه چرم قهوه‌ای برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p047-1.jpg",
+    "p047-2.jpg"
+   ],
+   "viewCount": 985,
+   "purchaseCount": 34
+  },
+  {
+   "id": "p048",
+   "category": "bags",
+   "title": "کیف دستی مجلسی زنانه صورتی برند نخ‌ریس",
+   "description": "کیف دستی مجلسی زنانه با ظرفیت ۴ لیتر و جنس چرم مصنوعی. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ صورتی؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 960000,
+   "stock": 20,
+   "tags": [
+    "کیف",
+    "کیف زنانه",
+    "نخ‌ریس",
+    "صورتی",
+    "چرم مصنوعی"
+   ],
+   "options": {
+    "brand": "نخ‌ریس",
+    "color": "صورتی",
+    "material": "چرم مصنوعی",
+    "capacity": 4
+   },
+   "metaTitle": "خرید کیف دستی مجلسی زنانه صورتی برند نخ‌ریس | زرین‌شاپ",
+   "metaDescription": "کیف دستی مجلسی زنانه صورتی برند نخ‌ریس با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p048-1.jpg",
+    "p048-2.jpg"
+   ],
+   "viewCount": 1478,
+   "purchaseCount": 162
+  },
+  {
+   "id": "p049",
+   "category": "bags",
+   "title": "کیف کراس‌بادی مشکی برند مدآرا",
+   "description": "کیف کراس‌بادی با ظرفیت ۳ لیتر و جنس چرم مصنوعی. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ مشکی؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 780000,
+   "stock": 3,
+   "tags": [
+    "کیف",
+    "کیف زنانه",
+    "مدآرا",
+    "مشکی",
+    "چرم مصنوعی"
+   ],
+   "options": {
+    "brand": "مدآرا",
+    "color": "مشکی",
+    "material": "چرم مصنوعی",
+    "capacity": 3
+   },
+   "metaTitle": "خرید کیف کراس‌بادی مشکی برند مدآرا | زرین‌شاپ",
+   "metaDescription": "کیف کراس‌بادی مشکی برند مدآرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p049-1.jpg",
+    "p049-2.jpg"
+   ],
+   "viewCount": 2533,
+   "purchaseCount": 146
+  },
+  {
+   "id": "p050",
+   "category": "bags",
+   "title": "کیف رودوشی زنانه بنفش برند رادین",
+   "description": "کیف رودوشی زنانه با ظرفیت ۸ لیتر و جنس چرم مصنوعی. جیب‌های جداگانه برای نظم بیشتر، زیپ‌های مقاوم و دوخت محکم. رنگ بنفش؛ مناسب استفادهٔ روزانه، دانشگاه و سفر.",
+   "price": 1190000,
+   "stock": 48,
+   "tags": [
+    "کیف",
+    "کیف زنانه",
+    "رادین",
+    "بنفش",
+    "چرم مصنوعی"
+   ],
+   "options": {
+    "brand": "رادین",
+    "color": "بنفش",
+    "material": "چرم مصنوعی",
+    "capacity": 8
+   },
+   "metaTitle": "خرید کیف رودوشی زنانه بنفش برند رادین | زرین‌شاپ",
+   "metaDescription": "کیف رودوشی زنانه بنفش برند رادین با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p050-1.jpg",
+    "p050-2.jpg"
+   ],
+   "viewCount": 255,
+   "purchaseCount": 6
+  },
+  {
+   "id": "p051",
+   "category": "mugs",
+   "title": "لیوان سرامیکی طرح‌دار سفید برند خانه‌آرا",
+   "description": "لیوان سرامیکی طرح‌دار با حجم ۳۵۰ میلی‌لیتر و جنس سرامیک باکیفیت. مناسب استفادهٔ روزانه در خانه، محل کار و سفر؛ قابل‌شستشو و بدون بو. رنگ سفید.",
+   "price": 185000,
+   "stock": 12,
+   "tags": [
+    "لیوان",
+    "ماگ",
+    "فلاسک",
+    "خانه‌آرا",
+    "سرامیک"
+   ],
+   "options": {
+    "brand": "خانه‌آرا",
+    "color": "سفید",
+    "material": "سرامیک",
+    "capacity_ml": 350
+   },
+   "metaTitle": "خرید لیوان سرامیکی طرح‌دار سفید برند خانه‌آرا | زرین‌شاپ",
+   "metaDescription": "لیوان سرامیکی طرح‌دار سفید برند خانه‌آرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p051-1.jpg",
+    "p051-2.jpg"
+   ],
+   "viewCount": 976,
+   "purchaseCount": 36
+  },
+  {
+   "id": "p052",
+   "category": "mugs",
+   "title": "ماگ استیل دوجداره نقره‌ای برند نوین‌خانه",
+   "description": "ماگ استیل دوجداره با حجم ۴۰۰ میلی‌لیتر و جنس استیل باکیفیت. مناسب استفادهٔ روزانه در خانه، محل کار و سفر؛ حفظ دمای نوشیدنی تا ۸ ساعت. رنگ نقره‌ای.",
+   "price": 390000,
+   "stock": 48,
+   "tags": [
+    "لیوان",
+    "ماگ",
+    "فلاسک",
+    "نوین‌خانه",
+    "استیل"
+   ],
+   "options": {
+    "brand": "نوین‌خانه",
+    "color": "نقره‌ای",
+    "material": "استیل",
+    "capacity_ml": 400
+   },
+   "metaTitle": "خرید ماگ استیل دوجداره نقره‌ای برند نوین‌خانه | زرین‌شاپ",
+   "metaDescription": "ماگ استیل دوجداره نقره‌ای برند نوین‌خانه با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p052-1.jpg",
+    "p052-2.jpg"
+   ],
+   "viewCount": 179,
+   "purchaseCount": 9
+  },
+  {
+   "id": "p053",
+   "category": "mugs",
+   "title": "لیوان شیشه‌ای دوجداره سبز برند پارس‌دکور",
+   "description": "لیوان شیشه‌ای دوجداره با حجم ۳۰۰ میلی‌لیتر و جنس شیشه باکیفیت. مناسب استفادهٔ روزانه در خانه، محل کار و سفر؛ قابل‌شستشو و بدون بو. رنگ سبز.",
+   "price": 260000,
+   "stock": 12,
+   "tags": [
+    "لیوان",
+    "ماگ",
+    "فلاسک",
+    "پارس‌دکور",
+    "شیشه"
+   ],
+   "options": {
+    "brand": "پارس‌دکور",
+    "color": "سبز",
+    "material": "شیشه",
+    "capacity_ml": 300
+   },
+   "metaTitle": "خرید لیوان شیشه‌ای دوجداره سبز برند پارس‌دکور | زرین‌شاپ",
+   "metaDescription": "لیوان شیشه‌ای دوجداره سبز برند پارس‌دکور با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p053-1.jpg",
+    "p053-2.jpg"
+   ],
+   "viewCount": 3598,
+   "purchaseCount": 244
+  },
+  {
+   "id": "p054",
+   "category": "mugs",
+   "title": "فلاسک چای ۵۰۰ میلی‌لیتری مشکی برند نوین‌خانه",
+   "description": "فلاسک چای ۵۰۰ میلی‌لیتری با حجم ۵۰۰ میلی‌لیتر و جنس استیل باکیفیت. مناسب استفادهٔ روزانه در خانه، محل کار و سفر؛ حفظ دمای نوشیدنی تا ۸ ساعت. رنگ مشکی.",
+   "price": 560000,
+   "stock": 5,
+   "tags": [
+    "لیوان",
+    "ماگ",
+    "فلاسک",
+    "نوین‌خانه",
+    "استیل"
+   ],
+   "options": {
+    "brand": "نوین‌خانه",
+    "color": "مشکی",
+    "material": "استیل",
+    "capacity_ml": 500
+   },
+   "metaTitle": "خرید فلاسک چای ۵۰۰ میلی‌لیتری مشکی برند نوین‌خانه | زرین‌شاپ",
+   "metaDescription": "فلاسک چای ۵۰۰ میلی‌لیتری مشکی برند نوین‌خانه با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p054-1.jpg",
+    "p054-2.jpg"
+   ],
+   "viewCount": 1210,
+   "purchaseCount": 90
+  },
+  {
+   "id": "p055",
+   "category": "mugs",
+   "title": "بطری آب ورزشی آبی برند خانه‌آرا",
+   "description": "بطری آب ورزشی با حجم ۷۵۰ میلی‌لیتر و جنس پلاستیک باکیفیت. مناسب استفادهٔ روزانه در خانه، محل کار و سفر؛ قابل‌شستشو و بدون بو. رنگ آبی.",
+   "price": 160000,
+   "stock": 35,
+   "tags": [
+    "لیوان",
+    "ماگ",
+    "فلاسک",
+    "خانه‌آرا",
+    "پلاستیک"
+   ],
+   "options": {
+    "brand": "خانه‌آرا",
+    "color": "آبی",
+    "material": "پلاستیک",
+    "capacity_ml": 750
+   },
+   "metaTitle": "خرید بطری آب ورزشی آبی برند خانه‌آرا | زرین‌شاپ",
+   "metaDescription": "بطری آب ورزشی آبی برند خانه‌آرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p055-1.jpg",
+    "p055-2.jpg"
+   ],
+   "viewCount": 469,
+   "purchaseCount": 4
+  },
+  {
+   "id": "p056",
+   "category": "mugs",
+   "title": "قمقمه سفری یک‌لیتری سبز برند پارس‌دکور",
+   "description": "قمقمه سفری یک‌لیتری با حجم ۱۰۰۰ میلی‌لیتر و جنس استیل باکیفیت. مناسب استفادهٔ روزانه در خانه، محل کار و سفر؛ حفظ دمای نوشیدنی تا ۸ ساعت. رنگ سبز.",
+   "price": 740000,
+   "stock": 20,
+   "tags": [
+    "لیوان",
+    "ماگ",
+    "فلاسک",
+    "پارس‌دکور",
+    "استیل"
+   ],
+   "options": {
+    "brand": "پارس‌دکور",
+    "color": "سبز",
+    "material": "استیل",
+    "capacity_ml": 1000
+   },
+   "metaTitle": "خرید قمقمه سفری یک‌لیتری سبز برند پارس‌دکور | زرین‌شاپ",
+   "metaDescription": "قمقمه سفری یک‌لیتری سبز برند پارس‌دکور با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p056-1.jpg",
+    "p056-2.jpg"
+   ],
+   "viewCount": 806,
+   "purchaseCount": 0
+  },
+  {
+   "id": "p057",
+   "category": "lighting",
+   "title": "آباژور رومیزی مدرن کرم برند خانه‌آرا",
+   "description": "آباژور رومیزی مدرن با لامپ LED و توان ۹ وات؛ نور ملایم و بدون چشمک برای مطالعه و فضای خواب. بدنهٔ مقاوم، پایهٔ پایدار و کلید روشن/خاموش روی کابل. رنگ کرم.",
+   "price": 690000,
+   "stock": 90,
+   "tags": [
+    "آباژور",
+    "چراغ مطالعه",
+    "چراغ خواب",
+    "خانه‌آرا",
+    "روشنایی"
+   ],
+   "options": {
+    "brand": "خانه‌آرا",
+    "color": "کرم",
+    "bulb_type": "LED",
+    "power": 9
+   },
+   "metaTitle": "خرید آباژور رومیزی مدرن کرم برند خانه‌آرا | زرین‌شاپ",
+   "metaDescription": "آباژور رومیزی مدرن کرم برند خانه‌آرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p057-1.jpg",
+    "p057-2.jpg"
+   ],
+   "viewCount": 807,
+   "purchaseCount": 3
+  },
+  {
+   "id": "p058",
+   "category": "lighting",
+   "title": "چراغ مطالعه رومیزی مشکی برند پارس‌دکور",
+   "description": "چراغ مطالعه رومیزی با لامپ LED و توان ۷ وات؛ نور ملایم و بدون چشمک برای مطالعه و فضای خواب. بدنهٔ مقاوم، پایهٔ پایدار و کلید روشن/خاموش روی کابل. رنگ مشکی.",
+   "price": 420000,
+   "stock": 60,
+   "tags": [
+    "آباژور",
+    "چراغ مطالعه",
+    "چراغ خواب",
+    "پارس‌دکور",
+    "روشنایی"
+   ],
+   "options": {
+    "brand": "پارس‌دکور",
+    "color": "مشکی",
+    "bulb_type": "LED",
+    "power": 7
+   },
+   "metaTitle": "خرید چراغ مطالعه رومیزی مشکی برند پارس‌دکور | زرین‌شاپ",
+   "metaDescription": "چراغ مطالعه رومیزی مشکی برند پارس‌دکور با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p058-1.jpg",
+    "p058-2.jpg"
+   ],
+   "viewCount": 774,
+   "purchaseCount": 15
+  },
+  {
+   "id": "p059",
+   "category": "lighting",
+   "title": "آباژور کنار تخت پارچه‌ای سفید برند نوین‌خانه",
+   "description": "آباژور کنار تخت پارچه‌ای با لامپ LED و توان ۱۲ وات؛ نور ملایم و بدون چشمک برای مطالعه و فضای خواب. بدنهٔ مقاوم، پایهٔ پایدار و کلید روشن/خاموش روی کابل. رنگ سفید.",
+   "price": 580000,
+   "stock": 3,
+   "tags": [
+    "آباژور",
+    "چراغ مطالعه",
+    "چراغ خواب",
+    "نوین‌خانه",
+    "روشنایی"
+   ],
+   "options": {
+    "brand": "نوین‌خانه",
+    "color": "سفید",
+    "bulb_type": "LED",
+    "power": 12
+   },
+   "metaTitle": "خرید آباژور کنار تخت پارچه‌ای سفید برند نوین‌خانه | زرین‌شاپ",
+   "metaDescription": "آباژور کنار تخت پارچه‌ای سفید برند نوین‌خانه با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p059-1.jpg",
+    "p059-2.jpg"
+   ],
+   "viewCount": 1479,
+   "purchaseCount": 72
+  },
+  {
+   "id": "p060",
+   "category": "lighting",
+   "title": "چراغ خواب کودک زرد برند خانه‌آرا",
+   "description": "چراغ خواب کودک با لامپ LED و توان ۳ وات؛ نور ملایم و بدون چشمک برای مطالعه و فضای خواب. بدنهٔ مقاوم، پایهٔ پایدار و کلید روشن/خاموش روی کابل. رنگ زرد.",
+   "price": 240000,
+   "stock": 120,
+   "tags": [
+    "آباژور",
+    "چراغ مطالعه",
+    "چراغ خواب",
+    "خانه‌آرا",
+    "روشنایی"
+   ],
+   "options": {
+    "brand": "خانه‌آرا",
+    "color": "زرد",
+    "bulb_type": "LED",
+    "power": 3
+   },
+   "metaTitle": "خرید چراغ خواب کودک زرد برند خانه‌آرا | زرین‌شاپ",
+   "metaDescription": "چراغ خواب کودک زرد برند خانه‌آرا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p060-1.jpg",
+    "p060-2.jpg"
+   ],
+   "viewCount": 572,
+   "purchaseCount": 0
+  },
+  {
+   "id": "p061",
+   "category": "lighting",
+   "title": "آباژور چوبی کلاسیک قهوه‌ای برند پارس‌دکور",
+   "description": "آباژور چوبی کلاسیک با لامپ رشته‌ای و توان ۴۰ وات؛ نور ملایم و بدون چشمک برای مطالعه و فضای خواب. بدنهٔ مقاوم، پایهٔ پایدار و کلید روشن/خاموش روی کابل. رنگ قهوه‌ای.",
+   "price": 890000,
+   "stock": 5,
+   "tags": [
+    "آباژور",
+    "چراغ مطالعه",
+    "چراغ خواب",
+    "پارس‌دکور",
+    "روشنایی"
+   ],
+   "options": {
+    "brand": "پارس‌دکور",
+    "color": "قهوه‌ای",
+    "bulb_type": "رشته‌ای",
+    "power": 40
+   },
+   "metaTitle": "خرید آباژور چوبی کلاسیک قهوه‌ای برند پارس‌دکور | زرین‌شاپ",
+   "metaDescription": "آباژور چوبی کلاسیک قهوه‌ای برند پارس‌دکور با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p061-1.jpg",
+    "p061-2.jpg"
+   ],
+   "viewCount": 1738,
+   "purchaseCount": 82
+  },
+  {
+   "id": "p062",
+   "category": "perfume",
+   "title": "ادکلن مردانه مدل نایت‌اسکای حجم ۱۰۰ میلی‌لیتر",
+   "description": "ادکلن مردانه مدل نایت‌اسکای با رایحهٔ چوبی، مناسب مردانه. ماندگاری بالا و پخش بوی ملایم در طول روز؛ حجم ۱۰۰ میلی‌لیتر. محصول اورجینال برند عطرسا با ضمانت اصالت.",
+   "price": 1850000,
+   "stock": 90,
+   "tags": [
+    "عطر",
+    "ادکلن",
+    "ادوپرفیوم",
+    "عطرسا",
+    "مردانه"
+   ],
+   "options": {
+    "brand": "عطرسا",
+    "gender": "مردانه",
+    "volume": 100,
+    "fragrance_family": "چوبی"
+   },
+   "metaTitle": "خرید ادکلن مردانه مدل نایت‌اسکای حجم ۱۰۰… | زرین‌شاپ",
+   "metaDescription": "ادکلن مردانه مدل نایت‌اسکای حجم ۱۰۰ میلی‌لیتر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p062-1.jpg",
+    "p062-2.jpg"
+   ],
+   "viewCount": 324,
+   "purchaseCount": 18
+  },
+  {
+   "id": "p063",
+   "category": "perfume",
+   "title": "عطر زنانه مدل گل‌های بهاری حجم ۷۵ میلی‌لیتر",
+   "description": "عطر زنانه مدل گل‌های بهاری با رایحهٔ گلی، مناسب زنانه. ماندگاری بالا و پخش بوی ملایم در طول روز؛ حجم ۷۵ میلی‌لیتر. محصول اورجینال برند رز با ضمانت اصالت.",
+   "price": 1650000,
+   "stock": 90,
+   "tags": [
+    "عطر",
+    "ادکلن",
+    "ادوپرفیوم",
+    "رز",
+    "زنانه"
+   ],
+   "options": {
+    "brand": "رز",
+    "gender": "زنانه",
+    "volume": 75,
+    "fragrance_family": "گلی"
+   },
+   "metaTitle": "خرید عطر زنانه مدل گل‌های بهاری حجم ۷۵ میلی‌لیتر | زرین‌شاپ",
+   "metaDescription": "عطر زنانه مدل گل‌های بهاری حجم ۷۵ میلی‌لیتر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p063-1.jpg",
+    "p063-2.jpg"
+   ],
+   "viewCount": 641,
+   "purchaseCount": 3
+  },
+  {
+   "id": "p064",
+   "category": "perfume",
+   "title": "ادوپرفیوم یونیسکس مدل کهربا حجم ۵۰ میلی‌لیتر",
+   "description": "ادوپرفیوم یونیسکس مدل کهربا با رایحهٔ شرقی، مناسب یونیسکس. ماندگاری بالا و پخش بوی ملایم در طول روز؛ حجم ۵۰ میلی‌لیتر. محصول اورجینال برند آرنوا با ضمانت اصالت.",
+   "price": 2250000,
+   "stock": 0,
+   "tags": [
+    "عطر",
+    "ادکلن",
+    "ادوپرفیوم",
+    "آرنوا",
+    "یونیسکس"
+   ],
+   "options": {
+    "brand": "آرنوا",
+    "gender": "یونیسکس",
+    "volume": 50,
+    "fragrance_family": "شرقی"
+   },
+   "metaTitle": "خرید ادوپرفیوم یونیسکس مدل کهربا حجم ۵۰ میلی‌لیتر | زرین‌شاپ",
+   "metaDescription": "ادوپرفیوم یونیسکس مدل کهربا حجم ۵۰ میلی‌لیتر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p064-1.jpg",
+    "p064-2.jpg"
+   ],
+   "viewCount": 1989,
+   "purchaseCount": 127
+  },
+  {
+   "id": "p065",
+   "category": "perfume",
+   "title": "اسپری خوشبوکننده بدن حجم ۲۰۰ میلی‌لیتر",
+   "description": "اسپری خوشبوکننده بدن با رایحهٔ مرکباتی، مناسب زنانه. ماندگاری بالا و پخش بوی ملایم در طول روز؛ حجم ۲۰۰ میلی‌لیتر. محصول اورجینال برند ماهور با ضمانت اصالت.",
+   "price": 280000,
+   "stock": 90,
+   "tags": [
+    "عطر",
+    "ادکلن",
+    "ادوپرفیوم",
+    "ماهور",
+    "زنانه"
+   ],
+   "options": {
+    "brand": "ماهور",
+    "gender": "زنانه",
+    "volume": 200,
+    "fragrance_family": "مرکباتی"
+   },
+   "metaTitle": "خرید اسپری خوشبوکننده بدن حجم ۲۰۰ میلی‌لیتر | زرین‌شاپ",
+   "metaDescription": "اسپری خوشبوکننده بدن حجم ۲۰۰ میلی‌لیتر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p065-1.jpg",
+    "p065-2.jpg"
+   ],
+   "viewCount": 709,
+   "purchaseCount": 2
+  },
+  {
+   "id": "p066",
+   "category": "perfume",
+   "title": "ادکلن اسپورت مدل آکوا حجم ۱۰۰ میلی‌لیتر",
+   "description": "ادکلن اسپورت مدل آکوا با رایحهٔ مرکباتی، مناسب مردانه. ماندگاری بالا و پخش بوی ملایم در طول روز؛ حجم ۱۰۰ میلی‌لیتر. محصول اورجینال برند نیلوفر با ضمانت اصالت.",
+   "price": 1250000,
+   "stock": 8,
+   "tags": [
+    "عطر",
+    "ادکلن",
+    "ادوپرفیوم",
+    "نیلوفر",
+    "مردانه"
+   ],
+   "options": {
+    "brand": "نیلوفر",
+    "gender": "مردانه",
+    "volume": 100,
+    "fragrance_family": "مرکباتی"
+   },
+   "metaTitle": "خرید ادکلن اسپورت مدل آکوا حجم ۱۰۰ میلی‌لیتر | زرین‌شاپ",
+   "metaDescription": "ادکلن اسپورت مدل آکوا حجم ۱۰۰ میلی‌لیتر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p066-1.jpg",
+    "p066-2.jpg"
+   ],
+   "viewCount": 1948,
+   "purchaseCount": 81
+  },
+  {
+   "id": "p067",
+   "category": "perfume",
+   "title": "عطر جیبی زنانه حجم ۳۰ میلی‌لیتر",
+   "description": "عطر جیبی زنانه با رایحهٔ شیرین، مناسب زنانه. ماندگاری بالا و پخش بوی ملایم در طول روز؛ حجم ۳۰ میلی‌لیتر. محصول اورجینال برند رز با ضمانت اصالت.",
+   "price": 420000,
+   "stock": 8,
+   "tags": [
+    "عطر",
+    "ادکلن",
+    "ادوپرفیوم",
+    "رز",
+    "زنانه"
+   ],
+   "options": {
+    "brand": "رز",
+    "gender": "زنانه",
+    "volume": 30,
+    "fragrance_family": "شیرین"
+   },
+   "metaTitle": "خرید عطر جیبی زنانه حجم ۳۰ میلی‌لیتر | زرین‌شاپ",
+   "metaDescription": "عطر جیبی زنانه حجم ۳۰ میلی‌لیتر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p067-1.jpg",
+    "p067-2.jpg"
+   ],
+   "viewCount": 4319,
+   "purchaseCount": 250
+  },
+  {
+   "id": "p068",
+   "category": "makeup",
+   "title": "رژ لب جامد مات برند آرنوا",
+   "description": "رژ لب جامد مات با فرمولی ملایم و مناسب انواع پوست؛ ماندگاری بالا و بدون خشکی. بسته‌بندی بهداشتی و اصل از برند آرنوا. رنگ قرمز.",
+   "price": 340000,
+   "stock": 48,
+   "tags": [
+    "رژ لب",
+    "آرایشی",
+    "مراقبت پوست",
+    "آرنوا"
+   ],
+   "options": {
+    "brand": "آرنوا",
+    "product_type": "رژ لب"
+   },
+   "metaTitle": "خرید رژ لب جامد مات برند آرنوا | زرین‌شاپ",
+   "metaDescription": "رژ لب جامد مات برند آرنوا با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p068-1.jpg",
+    "p068-2.jpg"
+   ],
+   "viewCount": 2648,
+   "purchaseCount": 200
+  },
+  {
+   "id": "p069",
+   "category": "makeup",
+   "title": "رژ لب مایع ماندگار برند ماهور",
+   "description": "رژ لب مایع ماندگار با فرمولی ملایم و مناسب انواع پوست؛ ماندگاری بالا و بدون خشکی. بسته‌بندی بهداشتی و اصل از برند ماهور. رنگ صورتی.",
+   "price": 295000,
+   "stock": 60,
+   "tags": [
+    "رژ لب",
+    "آرایشی",
+    "مراقبت پوست",
+    "ماهور"
+   ],
+   "options": {
+    "brand": "ماهور",
+    "product_type": "رژ لب"
+   },
+   "metaTitle": "خرید رژ لب مایع ماندگار برند ماهور | زرین‌شاپ",
+   "metaDescription": "رژ لب مایع ماندگار برند ماهور با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p069-1.jpg",
+    "p069-2.jpg"
+   ],
+   "viewCount": 68,
+   "purchaseCount": 3
+  },
+  {
+   "id": "p070",
+   "category": "makeup",
+   "title": "رژ لب مرطوب‌کننده براق برند نیلوفر",
+   "description": "رژ لب مرطوب‌کننده براق با فرمولی ملایم و مناسب انواع پوست؛ ماندگاری بالا و بدون خشکی. بسته‌بندی بهداشتی و اصل از برند نیلوفر. رنگ نارنجی.",
+   "price": 270000,
+   "stock": 35,
+   "tags": [
+    "رژ لب",
+    "آرایشی",
+    "مراقبت پوست",
+    "نیلوفر"
+   ],
+   "options": {
+    "brand": "نیلوفر",
+    "product_type": "رژ لب"
+   },
+   "metaTitle": "خرید رژ لب مرطوب‌کننده براق برند نیلوفر | زرین‌شاپ",
+   "metaDescription": "رژ لب مرطوب‌کننده براق برند نیلوفر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p070-1.jpg",
+    "p070-2.jpg"
+   ],
+   "viewCount": 791,
+   "purchaseCount": 51
+  },
+  {
+   "id": "p071",
+   "category": "makeup",
+   "title": "کرم مرطوب‌کننده صورت برند رز",
+   "description": "کرم مرطوب‌کننده صورت با فرمولی ملایم و مناسب انواع پوست؛ ماندگاری بالا و بدون خشکی. بسته‌بندی بهداشتی و اصل از برند رز. رنگ سفید.",
+   "price": 380000,
+   "stock": 48,
+   "tags": [
+    "کرم مرطوب‌کننده",
+    "آرایشی",
+    "مراقبت پوست",
+    "رز"
+   ],
+   "options": {
+    "brand": "رز",
+    "product_type": "کرم مرطوب‌کننده"
+   },
+   "metaTitle": "خرید کرم مرطوب‌کننده صورت برند رز | زرین‌شاپ",
+   "metaDescription": "کرم مرطوب‌کننده صورت برند رز با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p071-1.jpg",
+    "p071-2.jpg"
+   ],
+   "viewCount": 1504,
+   "purchaseCount": 57
+  },
+  {
+   "id": "p072",
+   "category": "makeup",
+   "title": "کرم ضدآفتاب SPF50 برند نیلوفر",
+   "description": "کرم ضدآفتاب SPF50 با فرمولی ملایم و مناسب انواع پوست؛ ماندگاری بالا و بدون خشکی. بسته‌بندی بهداشتی و اصل از برند نیلوفر. رنگ کرم.",
+   "price": 450000,
+   "stock": 90,
+   "tags": [
+    "ضدآفتاب",
+    "آرایشی",
+    "مراقبت پوست",
+    "نیلوفر"
+   ],
+   "options": {
+    "brand": "نیلوفر",
+    "product_type": "ضدآفتاب"
+   },
+   "metaTitle": "خرید کرم ضدآفتاب SPF50 برند نیلوفر | زرین‌شاپ",
+   "metaDescription": "کرم ضدآفتاب SPF50 برند نیلوفر با ضمانت اصالت کالا و ارسال سریع. قیمت و مشخصات کامل را در زرین‌شاپ ببینید.",
+   "images": [
+    "p072-1.jpg",
+    "p072-2.jpg"
+   ],
+   "viewCount": 755,
+   "purchaseCount": 0
+  }
+ ],
+ "reviews": [
+  {
+   "product": "p002",
+   "reviewer": 7,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p002",
+   "reviewer": 1,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p002",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p003",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p003",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p003",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": true
+  },
+  {
+   "product": "p003",
+   "reviewer": 5,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p004",
+   "reviewer": 9,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p004",
+   "reviewer": 6,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p004",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p006",
+   "reviewer": 7,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": false
+  },
+  {
+   "product": "p006",
+   "reviewer": 8,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": false
+  },
+  {
+   "product": "p006",
+   "reviewer": 4,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p006",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p006",
+   "reviewer": 4,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": true
+  },
+  {
+   "product": "p007",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p007",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p008",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p008",
+   "reviewer": 6,
+   "rating": 1,
+   "comment": "مطابق انتظارم نبود.",
+   "verified": false
+  },
+  {
+   "product": "p009",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": true
+  },
+  {
+   "product": "p009",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p009",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p009",
+   "reviewer": 5,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": true
+  },
+  {
+   "product": "p009",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p010",
+   "reviewer": 8,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p010",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": true
+  },
+  {
+   "product": "p010",
+   "reviewer": 2,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p011",
+   "reviewer": 0,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p012",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p012",
+   "reviewer": 9,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p013",
+   "reviewer": 0,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": false
+  },
+  {
+   "product": "p013",
+   "reviewer": 3,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p013",
+   "reviewer": 2,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": false
+  },
+  {
+   "product": "p013",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p014",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p014",
+   "reviewer": 6,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p015",
+   "reviewer": 1,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": true
+  },
+  {
+   "product": "p015",
+   "reviewer": 7,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": false
+  },
+  {
+   "product": "p015",
+   "reviewer": 2,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": true
+  },
+  {
+   "product": "p019",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p019",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p019",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p019",
+   "reviewer": 6,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p021",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p021",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p021",
+   "reviewer": 1,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": true
+  },
+  {
+   "product": "p021",
+   "reviewer": 4,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": true
+  },
+  {
+   "product": "p021",
+   "reviewer": 0,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": false
+  },
+  {
+   "product": "p023",
+   "reviewer": 0,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": true
+  },
+  {
+   "product": "p024",
+   "reviewer": 4,
+   "rating": 1,
+   "comment": "مطابق انتظارم نبود.",
+   "verified": false
+  },
+  {
+   "product": "p024",
+   "reviewer": 6,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": true
+  },
+  {
+   "product": "p024",
+   "reviewer": 3,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": true
+  },
+  {
+   "product": "p024",
+   "reviewer": 8,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p025",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p025",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": true
+  },
+  {
+   "product": "p026",
+   "reviewer": 5,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p026",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": true
+  },
+  {
+   "product": "p026",
+   "reviewer": 8,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p028",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p029",
+   "reviewer": 0,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p029",
+   "reviewer": 6,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": false
+  },
+  {
+   "product": "p032",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p032",
+   "reviewer": 1,
+   "rating": 1,
+   "comment": "مطابق انتظارم نبود.",
+   "verified": true
+  },
+  {
+   "product": "p033",
+   "reviewer": 3,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p033",
+   "reviewer": 4,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p033",
+   "reviewer": 0,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p035",
+   "reviewer": 0,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p035",
+   "reviewer": 8,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p035",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p035",
+   "reviewer": 1,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p036",
+   "reviewer": 5,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p036",
+   "reviewer": 5,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": true
+  },
+  {
+   "product": "p036",
+   "reviewer": 7,
+   "rating": 1,
+   "comment": "مطابق انتظارم نبود.",
+   "verified": true
+  },
+  {
+   "product": "p037",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": true
+  },
+  {
+   "product": "p038",
+   "reviewer": 6,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p038",
+   "reviewer": 9,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p038",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p038",
+   "reviewer": 4,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": false
+  },
+  {
+   "product": "p038",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p039",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": true
+  },
+  {
+   "product": "p039",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p040",
+   "reviewer": 6,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p040",
+   "reviewer": 4,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": true
+  },
+  {
+   "product": "p040",
+   "reviewer": 6,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p040",
+   "reviewer": 0,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p041",
+   "reviewer": 4,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p041",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p041",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": true
+  },
+  {
+   "product": "p041",
+   "reviewer": 4,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p041",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": true
+  },
+  {
+   "product": "p042",
+   "reviewer": 3,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p042",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p042",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p043",
+   "reviewer": 3,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": true
+  },
+  {
+   "product": "p043",
+   "reviewer": 6,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p043",
+   "reviewer": 6,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p043",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p043",
+   "reviewer": 7,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": false
+  },
+  {
+   "product": "p044",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p046",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p046",
+   "reviewer": 4,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p047",
+   "reviewer": 8,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": true
+  },
+  {
+   "product": "p047",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": true
+  },
+  {
+   "product": "p047",
+   "reviewer": 9,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": false
+  },
+  {
+   "product": "p048",
+   "reviewer": 5,
+   "rating": 1,
+   "comment": "مطابق انتظارم نبود.",
+   "verified": false
+  },
+  {
+   "product": "p049",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p049",
+   "reviewer": 8,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p050",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": true
+  },
+  {
+   "product": "p050",
+   "reviewer": 4,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p050",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p050",
+   "reviewer": 2,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p051",
+   "reviewer": 5,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p051",
+   "reviewer": 7,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p051",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p051",
+   "reviewer": 9,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p052",
+   "reviewer": 4,
+   "rating": 1,
+   "comment": "مطابق انتظارم نبود.",
+   "verified": false
+  },
+  {
+   "product": "p052",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p052",
+   "reviewer": 7,
+   "rating": 3,
+   "comment": "معمولی است؛ در حد قیمتش.",
+   "verified": true
+  },
+  {
+   "product": "p053",
+   "reviewer": 0,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p053",
+   "reviewer": 4,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p053",
+   "reviewer": 8,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p054",
+   "reviewer": 6,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p054",
+   "reviewer": 9,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": false
+  },
+  {
+   "product": "p058",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p058",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  },
+  {
+   "product": "p058",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p058",
+   "reviewer": 0,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p059",
+   "reviewer": 8,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p061",
+   "reviewer": 2,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p061",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p061",
+   "reviewer": 3,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": true
+  },
+  {
+   "product": "p062",
+   "reviewer": 0,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p063",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p063",
+   "reviewer": 3,
+   "rating": 2,
+   "comment": "انتظار بیشتری داشتم، کیفیت متوسط بود.",
+   "verified": true
+  },
+  {
+   "product": "p063",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p063",
+   "reviewer": 0,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p064",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": true
+  },
+  {
+   "product": "p064",
+   "reviewer": 8,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": true
+  },
+  {
+   "product": "p064",
+   "reviewer": 1,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": true
+  },
+  {
+   "product": "p066",
+   "reviewer": 2,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": true
+  },
+  {
+   "product": "p067",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "بسته‌بندی تمیز و ارسال سریع؛ از خرید راضی‌ام.",
+   "verified": false
+  },
+  {
+   "product": "p067",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": true
+  },
+  {
+   "product": "p067",
+   "reviewer": 1,
+   "rating": 3,
+   "comment": "نه عالی نه بد، قابل‌قبول.",
+   "verified": false
+  },
+  {
+   "product": "p067",
+   "reviewer": 5,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p067",
+   "reviewer": 9,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": false
+  },
+  {
+   "product": "p068",
+   "reviewer": 9,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": true
+  },
+  {
+   "product": "p068",
+   "reviewer": 0,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p068",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "کیفیت عالی بود، دقیقاً مثل توضیحات و تصاویر.",
+   "verified": true
+  },
+  {
+   "product": "p068",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "راضی هستم؛ انتظار کمی بیشتر از رنگ داشتم.",
+   "verified": false
+  },
+  {
+   "product": "p069",
+   "reviewer": 2,
+   "rating": 4,
+   "comment": "کیفیت مناسب و قیمت منصفانه.",
+   "verified": false
+  },
+  {
+   "product": "p069",
+   "reviewer": 9,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": false
+  },
+  {
+   "product": "p069",
+   "reviewer": 0,
+   "rating": 5,
+   "comment": "عالی! حتماً دوباره از همین فروشگاه خرید می‌کنم.",
+   "verified": false
+  },
+  {
+   "product": "p070",
+   "reviewer": 7,
+   "rating": 5,
+   "comment": "برای قیمتش واقعاً ارزش خرید دارد.",
+   "verified": true
+  },
+  {
+   "product": "p072",
+   "reviewer": 6,
+   "rating": 4,
+   "comment": "خوب و کاربردی است، فقط کمی ارسال طول کشید.",
+   "verified": false
+  }
+ ],
+ "discounts": [
+  {
+   "code": "WELCOME10",
+   "type": "percentage",
+   "value": 10,
+   "maxDiscount": 300000,
+   "minOrderAmount": 0,
+   "maxUses": 1000,
+   "days": 120
+  },
+  {
+   "code": "SHOP50",
+   "type": "fixed",
+   "value": 50000,
+   "minOrderAmount": 500000,
+   "maxUses": 500,
+   "days": 90
+  },
+  {
+   "code": "BIG20",
+   "type": "percentage",
+   "value": 20,
+   "maxDiscount": 1000000,
+   "minOrderAmount": 2000000,
+   "maxUses": 100,
+   "days": 60
+  }
+ ]
+}
