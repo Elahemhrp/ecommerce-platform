@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.tanstack/
+logs/
+uploads/*
+!uploads/.gitkeep
+.DS_Store
