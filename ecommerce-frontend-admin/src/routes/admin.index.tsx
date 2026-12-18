@@ -161,8 +161,8 @@ function Dashboard() {
         </div>
       </div>
 
-      <div className="grid items-stretch gap-4 xl:grid-cols-3">
-        <Panel className="flex h-full flex-col justify-between p-4 xl:col-span-2">
+      <div className="grid grid-cols-1 items-stretch gap-4 xl:grid-cols-3">
+        <Panel className="flex h-full min-w-0 flex-col justify-between p-4 xl:col-span-2">
           <div className="mb-3 flex items-center justify-between">
             <h2 className="flex items-center gap-2 font-bold">
               <TrendingUp className="h-4 w-4 text-primary" /> روند درآمد و سفارش‌ها (۳۰ روز اخیر)
@@ -221,8 +221,8 @@ function Dashboard() {
         </Panel>
       </div>
 
-      <div className="grid items-stretch gap-4 xl:grid-cols-3">
-        <Panel className="flex h-full flex-col p-4 sm:p-5 xl:col-span-2">
+      <div className="grid grid-cols-1 items-stretch gap-4 xl:grid-cols-3">
+        <Panel className="flex h-full min-w-0 flex-col p-4 sm:p-5 xl:col-span-2">
           <div className="mb-4">
             <h2 className="flex items-center gap-2 font-bold">
               <Trophy className="h-4 w-4 text-primary" /> محبوب‌ترین محصولات
@@ -231,7 +231,7 @@ function Dashboard() {
           </div>
 
           {top.isPending ? (
-            <div className="grid flex-1 auto-rows-fr gap-2">
+            <div className="grid flex-1 auto-rows-fr grid-cols-1 gap-2">
               {Array.from({ length: 10 }).map((_, i) => (
                 <Skeleton key={i} className="min-h-14 w-full rounded-xl" />
               ))}
@@ -239,12 +239,12 @@ function Dashboard() {
           ) : topData.length === 0 ? (
             <div className="flex flex-1 items-center justify-center rounded-xl border border-dashed py-16 text-sm text-muted-foreground">هنوز تعاملی برای محصولات ثبت نشده است.</div>
           ) : (
-            <ol className="grid flex-1 auto-rows-fr gap-2">
+            <ol className="grid min-w-0 flex-1 auto-rows-fr grid-cols-1 gap-2">
               {topData.map((t, i) => {
                 const featured = i < 3;
                 const pct = Math.max(4, Math.round(((Number(t.score) || 0) / maxScore) * 100));
                 return (
-                  <li key={t.id ?? i} className="min-h-14">
+                  <li key={t.id ?? i} className="min-h-14 min-w-0">
                     <button
                       type="button"
                       onClick={() => setSelected({ id: t.id, name: t.name })}
@@ -267,7 +267,7 @@ function Dashboard() {
                       </span>
                       <div className="min-w-0 flex-1">
                         <div className="flex items-baseline justify-between gap-3">
-                          <span className="truncate text-sm font-semibold transition-colors duration-300 group-hover:text-primary group-active:text-primary">{t.name}</span>
+                          <span className="line-clamp-2 min-w-0 break-words text-sm font-semibold transition-colors duration-300 group-hover:text-primary group-active:text-primary sm:line-clamp-1">{t.name}</span>
                           <span className="shrink-0 text-[11px] text-muted-foreground">{formatNumber(t.interactionCount)} تعامل</span>
                         </div>
                         <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-muted transition-all duration-300 group-hover:h-2.5 group-active:h-2.5">
