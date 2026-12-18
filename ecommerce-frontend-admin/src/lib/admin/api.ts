@@ -112,7 +112,7 @@ export async function apiRequest<T>(method: string, path: string, opts: RequestO
 }
 
 /** آپلود تصویر (multipart) روی سرور؛ آدرس نهایی تصویر را برمی‌گرداند. */
-export async function uploadImage(file: File): Promise<string> {
+export async function uploadImage(file: File, kind: "product" | "category" = "product"): Promise<string> {
   const fd = new FormData();
   fd.append("image", file);
   const headers: Record<string, string> = { Accept: "application/json" };
@@ -120,7 +120,7 @@ export async function uploadImage(file: File): Promise<string> {
   if (token) headers.Authorization = `Bearer ${token}`;
   let res: Response;
   try {
-    res = await fetch(`${API_BASE}/api/uploads/product-image`, { method: "POST", credentials: "omit", headers, body: fd });
+    res = await fetch(`${API_BASE}/api/uploads/${kind}-image`, { method: "POST", credentials: "omit", headers, body: fd });
   } catch {
     throw new ApiError(0, NETWORK_MESSAGE, null);
   }

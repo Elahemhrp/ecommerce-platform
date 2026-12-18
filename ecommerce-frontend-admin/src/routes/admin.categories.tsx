@@ -1,6 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ChevronLeft, FolderTree, ImageOff, LayoutList, Network, Pencil, Plus, Trash2, Upload } from "lucide-react";
+import { ChevronLeft, FolderTree, ImageOff, LayoutList, Network, Pencil, Plus, Trash2, Upload, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
@@ -20,7 +20,7 @@ import { resolveSeo } from "@/lib/admin/seo";
 import { useAdminQuery, useAllCategories, useFilters, useInvalidateAdmin, useSelection, useValidParams } from "@/components/admin/hooks";
 import { ActiveBadge, ToneBadge } from "@/components/admin/StatusBadge";
 import { ErrorBullets, toastError, toastSuccess } from "@/components/admin/notify";
-import { api, errorMessages } from "@/lib/admin/api";
+import { api, errorMessages, uploadImage } from "@/lib/admin/api";
 import type { BulkTarget } from "@/lib/admin/bulk";
 import { formatDate, formatNumber, parseNum } from "@/lib/admin/format";
 import { countActiveFilters, validateRanges } from "@/lib/admin/query";
@@ -309,6 +309,33 @@ function CategoryFormDialog({ open, category, onClose }: { open: boolean; catego
   const [v, setV] = useState(empty);
   const [errors, setErrors] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [uploading, setUploading] = useState(false);
+
+  const onFile = async (files: FileList | null) => {
+    const f = files?.[0];
+    if (!f) return;
+    if (!/^image\/(jpeg|png|webp|gif)$/.test(f.type)) {
+      toastError(new Error(`«${f.name}»: فقط JPG، PNG، WEBP و GIF مجاز است`));
+      if (fileRef.current) fileRef.current.value = "";
+      return;
+    }
+    if (f.size > 5 * 1024 * 1024) {
+      toastError(new Error(`«${f.name}»: حجم فایل بیشتر از ۵ مگابایت است`));
+      if (fileRef.current) fileRef.current.value = "";
+      return;
+    }
+    setUploading(true);
+    try {
+      const url = await uploadImage(f, "category");
+      setV((s) => ({ ...s, image: url }));
+    } catch (e) {
+      toastError(e);
+    } finally {
+      setUploading(false);
+      if (fileRef.current) fileRef.current.value = "";
+    }
+  };
 
   useEffect(() => {
     if (!open) return;
@@ -385,10 +412,28 @@ function CategoryFormDialog({ open, category, onClose }: { open: boolean; catego
           <Field label="توضیحات" counter={{ value: v.description.length, max: 1000 }} className="sm:col-span-2">
             <Textarea value={v.description} onChange={(e) => set("description", e.target.value)} rows={3} />
           </Field>
-          <Field label="آدرس تصویر" hint="برای حذف تصویر، خالی بگذارید" className="sm:col-span-2">
-            <div className="flex gap-2">
-              <Input value={v.image} onChange={(e) => set("image", e.target.value)} dir="ltr" placeholder="https://…" />
-              {v.image && <img src={v.image} alt="" className="h-9 w-9 shrink-0 rounded-md border object-cover" />}
+          <Field label="تصویر دسته" hint="از کامپیوتر یا گوشی انتخاب کنید یا آدرس تصویر را بدهید. حداکثر ۵ مگابایت (JPG، PNG، WEBP، GIF). برای حذف تصویر، آن را پاک کنید." className="sm:col-span-2">
+            <div className="space-y-2">
+              <input ref={fileRef} type="file" accept="image/jpeg,image/png,image/webp,image/gif" className="hidden" onChange={(e) => void onFile(e.target.files)} />
+              <Button type="button" variant="outline" disabled={uploading} onClick={() => fileRef.current?.click()}>
+                {uploading ? <Spinner /> : <Upload />} انتخاب تصویر از کامپیوتر یا گوشی
+              </Button>
+              <div className="flex gap-2">
+                <Input value={v.image} onChange={(e) => set("image", e.target.value)} dir="ltr" placeholder="یا آدرس تصویر: https://…" />
+              </div>
+              {v.image && (
+                <div className="group relative inline-block overflow-hidden rounded-lg border">
+                  <img src={v.image} alt="" className="h-24 w-24 object-cover" />
+                  <button
+                    type="button"
+                    onClick={() => set("image", "")}
+                    className="absolute end-1 top-1 rounded-full bg-card/90 p-1 text-danger"
+                    aria-label="حذف تصویر"
+                  >
+                    <X className="h-3 w-3" />
+                  </button>
+                </div>
+              )}
             </div>
           </Field>
           <SeoFields
@@ -416,7 +461,7 @@ function CategoryFormDialog({ open, category, onClose }: { open: boolean; catego
           <Button
             variant="gold"
             onClick={save}
-            disabled={saving || local.length > 0 || v.title.trim().length < 2 || v.metaTitle.length > 60 || v.metaDescription.length > 160 || v.description.length > 1000}
+            disabled={saving || uploading || local.length > 0 || v.title.trim().length < 2 || v.metaTitle.length > 60 || v.metaDescription.length > 160 || v.description.length > 1000}
           >
             {saving && <Spinner />}
             {editing ? "ذخیره تغییرات" : "ایجاد دسته"}
